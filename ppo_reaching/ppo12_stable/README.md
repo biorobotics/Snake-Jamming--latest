@@ -68,3 +68,7 @@ python ppo_reaching/ppo12_stable/train.py --out results/ppo12/train_smoke --step
 The first check covers reward properties, the Gymnasium API, contact termination, STL-only collision geometry, torque checks and agreement with archived joint / velocity / Marker / time samples. `PROVENANCE.json` records model and asset checksums; `reference/` stores the original successful rollout.
 
 This upload contains PPO1.2 stable, not the separate 300 / 400 / 600 / 1,200-map fine-tuned models or their evaluation datasets.
+
+The [mixed-map training-size report](reports/training_size_mixed_20261201/README.md)
+contains a separate evaluation snapshot for those task-specific models, with
+overall and BINSAT-failure-subset success plots. The 400-map point is pending.

@@ -1,0 +1,78 @@
+{
+  "test_maps": 300,
+  "test_scene_sha256": "344dea24172833d9a9ecddcd2ec9d67db50a6e2051cf93a3dd8a3b1741f874ce",
+  "source_mixed_sha256": "0ab94ce17d24c5de8c74c0a920232619ce43a16dbfdfd763b1e32b36946d6660",
+  "training_pool_maps": 1200,
+  "training_pool_sha256": "742a0879c46f6e19e73551aaa97cd824ab48df48381a3651444617d2c6d41c83",
+  "training_sizes": [
+    300,
+    400,
+    600,
+    1200
+  ],
+  "internal_replicates": [
+    2029,
+    2031
+  ],
+  "baseline_successes": 58,
+  "baseline_total": 300,
+  "initialization": "same per-replicate 120-map warm-up final.zip as archived 300/600/1200 arms",
+  "validation": "same 60 validation maps; no mixed-test selection",
+  "models": [
+    {
+      "size": 300,
+      "seed": 2029,
+      "training_budget": 8388608,
+      "sha256": "e39bde63878b2c7bb810b6f6eaf0a24454373ef68a82ccf8932b562e850f20d3"
+    },
+    {
+      "size": 300,
+      "seed": 2031,
+      "training_budget": 8388608,
+      "sha256": "802993b8cb5f67d7a7cf3f8d76f29b7fccbbd4031f41049c69c906e47c85d729"
+    },
+    {
+      "size": 400,
+      "seed": 2029,
+      "training_budget": 8388608
+    },
+    {
+      "size": 400,
+      "seed": 2031,
+      "training_budget": 8388608
+    },
+    {
+      "size": 600,
+      "seed": 2029,
+      "training_budget": 8388608,
+      "sha256": "8fb8c78a6e3bdcecabf76daba4fc0dbd1afe6ed4f2d5e3ac0f79737da7acc4f1"
+    },
+    {
+      "size": 600,
+      "seed": 2031,
+      "training_budget": 8388608,
+      "sha256": "ee97e4a489cbd9d0ac43ce3bc480c24734461c53f912231efaffaf6aaf9da119"
+    },
+    {
+      "size": 1200,
+      "seed": 2029,
+      "training_budget": 8388608,
+      "sha256": "703fe588144894548770c2bc9da77c2f435ab33b1b3d97b6e62aa1fb4c6e12d9"
+    },
+    {
+      "size": 1200,
+      "seed": 2031,
+      "training_budget": 8388608,
+      "sha256": "bdff4ab41cefae9332742bea3b5dcbc02d9cb5527685391ca086c0e0fa3b9931"
+    }
+  ],
+  "model_scope": "Task-specific anchor-reaching fine-tuned checkpoints. These are not the bundled PPO1.2 stable single-obstacle checkpoint.",
+  "test_composition": {
+    "two_element_maps": 120,
+    "three_element_maps": 180
+  },
+  "three_element_sampling": "Local perturbations of three previously successful PPO cases; all admitted failures retained.",
+  "data_scope": "300 new maps only; twelve controls excluded. The exact same physical maps and goal/start states are used for each checkpoint and BINSAT.",
+  "weights_and_full_map_dataset_included": false,
+  "training_size400_status": "pending training and complete test evaluation"
+}
