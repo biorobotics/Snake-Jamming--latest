@@ -6,6 +6,10 @@ retained. The [PPO reaching study](ppo_reaching/README.md) provides a separate
 fixed-pivot MuJoCo environment, seeded map generator, training and evaluation
 commands, and a reference PPO checkpoint.
 
+The separate [PPO1.2 stable module](ppo_reaching/ppo12_stable/README.md) adds the
+registered Approach Velocity policy, zero command-magnitude cost, first-contact
+training termination, archived weights and portable reproduction commands.
+
 ## Quick start
 
 From the repository root, with Python 3.11+ and an OpenGL-capable desktop:
