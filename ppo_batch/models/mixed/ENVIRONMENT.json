@@ -1,0 +1,200 @@
+{
+  "cfg": {
+    "timestep": 0.002,
+    "substeps": 10,
+    "max_steps": 1500,
+    "goal_tolerance_m": 0.02,
+    "failure_penalty": 150.0,
+    "action_scale_rad": 0.12,
+    "position_kp": 32.0,
+    "position_kv": 1.0,
+    "actuator_limit_nm": 2.0,
+    "rnea_limit_nm": 2.0,
+    "rnea_omega_rad_s": 7.5,
+    "contact_clearance_m": 0.001,
+    "max_training_obstacles": 3,
+    "random_map_count": 24,
+    "clearance_scale_m": 0.12,
+    "velocity_scale_rad_s": 6.0,
+    "allow_obstacle_contact": true,
+    "mesh_only_collision": true
+  },
+  "spec": {
+    "seed": 2026,
+    "evaluation_seed": 85000,
+    "initial_q_rad": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_witness_rad": [
+      0.5252754036153495,
+      -0.7512110871031931,
+      0.49789108678272065,
+      -0.4016427306971055,
+      0.11318513826218965,
+      0.7542251463786234
+    ],
+    "random_start_radius_rad": 0.04,
+    "random_target_radius_rad": 0.14,
+    "obstacle": {
+      "fraction_along_tip_goal": 0.53,
+      "dimensions_m": [
+        0.046,
+        0.052
+      ],
+      "yaw_rad": 0.0,
+      "connectivity_attempts": 4000
+    },
+    "goal_tolerance_m": 0.02,
+    "max_steps": 1500,
+    "torque_limit_nm": 2.0,
+    "servo_error_cap_rad": 0.05,
+    "reward": {
+      "progress": 24.0,
+      "success": 8.0,
+      "action": 0.0,
+      "smoothness": 0.0005,
+      "collision": 8.0,
+      "other_failure": 8.0,
+      "obstacle_contact_cost_per_s": 8.0
+    },
+    "ppo": {
+      "n_steps": 256,
+      "batch_size": 256,
+      "n_epochs": 8,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "workers": 4,
+      "evaluation_interval": 8192,
+      "fixed_steps": 122880,
+      "random_steps": 98304,
+      "obstacle_steps": 196608,
+      "random_eval_episodes": 12
+    },
+    "fit": {
+      "coefficients": 10,
+      "smoothing": 5e-05,
+      "terminal_hold_s": 2.0,
+      "tracking_gain": 1.6
+    },
+    "video": {
+      "fps": 30,
+      "width": 768,
+      "height": 640
+    },
+    "obstacle_clearance": {
+      "threshold_m": 0.02,
+      "weight": 0.0
+    },
+    "mesh_only_collision": true,
+    "allow_obstacle_contact": true,
+    "closing_speed": {
+      "influence_distance_m": 0.03,
+      "safe_distance_m": 0.005,
+      "reference_speed_m_s": 0.15,
+      "scale_per_second": 8.0,
+      "mode": "approach"
+    },
+    "terminate_on_training_contact": true
+  },
+  "bounds": [
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ]
+  ],
+  "q_indices": [
+    0,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "v_indices": [
+    0,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "robot_geoms": [
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47,
+    51,
+    54
+  ],
+  "modules": [
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0,
+    11
+  ],
+  "obstacle_geoms": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "marker_id": 13,
+  "head_id": 0,
+  "joint_scale": [
+    1.57079632679,
+    1.57079632679,
+    1.57079632679,
+    1.57079632679,
+    1.57079632679,
+    1.57079632679
+  ],
+  "actuator_limits": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+  ]
+}

@@ -5,6 +5,15 @@ robot meshes and MJCF hierarchy are reused; reference and previous variants are
 retained. The analytical module adds Min-Max initial contact-force prediction,
 normal-force increments, shear overwrite, reaching reactions and contact-warning tracking.
 
+## GPU Batch reaching
+
+The separate [PPO1.2 Batch migration module](ppo_batch/README.md) adds real
+MuJoCo Warp / mjlab GPU simulation, independent batched PPO policies,
+repository-relative models/maps/checkpoints, native MuJoCo verification and
+resume support. It includes fixed mixed-map evaluation subsets and a separate
+300-map single-task diagnostic set. GPU contact behavior has documented
+differences from the native evaluator; physical anchoring remains fixed.
+
 ## Analytical calculation and tracking
 
 Start with the [analytical model guide](anchoring_models/README.md) for runnable

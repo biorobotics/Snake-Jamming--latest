@@ -1,0 +1,76 @@
+{
+  "test_maps": 300,
+  "baseline_rate": 0.19333333333333333,
+  "training_pool_maps": 1200,
+  "groups": [
+    {
+      "training_maps": 300,
+      "complete": true,
+      "rate": 0.19666666666666666,
+      "models": [
+        {
+          "seed": 2029,
+          "completed": 300,
+          "successes": 5
+        },
+        {
+          "seed": 2031,
+          "completed": 300,
+          "successes": 113
+        }
+      ]
+    },
+    {
+      "training_maps": 400,
+      "complete": false,
+      "rate": null,
+      "models": [
+        {
+          "seed": 2029,
+          "completed": 0,
+          "successes": 0
+        },
+        {
+          "seed": 2031,
+          "completed": 0,
+          "successes": 0
+        }
+      ]
+    },
+    {
+      "training_maps": 600,
+      "complete": true,
+      "rate": 0.21333333333333335,
+      "models": [
+        {
+          "seed": 2029,
+          "completed": 300,
+          "successes": 39
+        },
+        {
+          "seed": 2031,
+          "completed": 300,
+          "successes": 89
+        }
+      ]
+    },
+    {
+      "training_maps": 1200,
+      "complete": true,
+      "rate": 0.10166666666666667,
+      "models": [
+        {
+          "seed": 2029,
+          "completed": 300,
+          "successes": 17
+        },
+        {
+          "seed": 2031,
+          "completed": 300,
+          "successes": 44
+        }
+      ]
+    }
+  ],
+  "utc": "2026-12-01T19:40:33.667111+00:00"
+}

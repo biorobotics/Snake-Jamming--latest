@@ -1,0 +1,27 @@
+{
+  "status": "portable_package_operational_contact_parity_incomplete",
+  "native_full_trace_max_difference": 0.0,
+  "native_reference_families": [
+    "wrap",
+    "penetration",
+    "anchor"
+  ],
+  "gpu_families_passed": [
+    "wrap",
+    "penetration",
+    "anchor",
+    "mixed"
+  ],
+  "gpu_training_policies": 2,
+  "training_steps_per_policy": 4096,
+  "policy_parameter_delta_l2": {
+    "n2000_seed2026": 2.1292619705200195,
+    "n2000_seed2028": 1.8190526962280273
+  },
+  "gpu_checkpoint_to_native_trace_max_difference": 0.0,
+  "dataset_and_asset_verification": true,
+  "full_native_gpu_contact_equivalence": false,
+  "anchoring_physics_included": false,
+  "recorded_utc": "2026-12-09T01:45:00Z",
+  "speed_measurement_scope": "Small 8-world smoke while production jobs were active; not an acceleration comparison."
+}

@@ -1,0 +1,22 @@
+{
+  "family": "penetration",
+  "policies": 18,
+  "worlds": 72,
+  "per_policy_envs": 4,
+  "per_policy_rollout_steps": 256,
+  "per_policy_rollout_batch": 1024,
+  "aggregate_transitions_s": 2616.602903051389,
+  "original_cpu4_transitions_s": 764.5998083747472,
+  "speedup_vs_one_original_cpu_job": 3.4221861873249835,
+  "setup_compile_s": 1.4190886430442333,
+  "rollout_and_update_wall_s": [
+    7.421060075983405,
+    7.354836378246546,
+    7.039183183573186,
+    7.044248089194298
+  ],
+  "original_sb3_hyperparameters_preserved": true,
+  "independent_optimizer_and_rng": true,
+  "variant": "PPO1.2-batch, documented solver/convex-distance migration",
+  "utc": "2026-12-06T20:50:40.081370+00:00"
+}

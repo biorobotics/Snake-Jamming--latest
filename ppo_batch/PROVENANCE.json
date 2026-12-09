@@ -1,0 +1,27 @@
+{
+  "source_repository": "https://github.com/biorobotics/Snake-Jamming--latest",
+  "original_ppo12_checkpoint_sha256": "8cda003df0b8c0228ccfba98176f8c8f5f15a5a781538db1802955067edac4c2",
+  "original_backend_sources": {
+    "batch_env.py": "6605fb0e399923aa0400131ef6412d2409633a35abd737d93631918619a0e28a",
+    "mixed_env.py": "652e565d89674b2f69521ca1fb5e3e1e61c907e9a514f743fc0a1d12b5ebc6c5",
+    "train.py": "d26c400e58e9c29379df5cc278ac4f894dc4f874eee1dc5762fb841a8fe65baf",
+    "neural.py": "86ab9c84849446a9577fe0a3dd3d6538726765de11a44a4774e928d6ae7aaf64",
+    "exact_geometry_cpu.py": "bd287fd1003e363b6c404679b375362474ba8afc774912831c4f8a66c1e95d5c",
+    "legacy_environment.py": "2b3ddbf2e960216c618aa1480fa290d5ef393d60ee2e7a9b274cb6e2b9e4d64f",
+    "legacy_mixed_physics.py": "30886470ac15910f907bd058cf262305124903c5cebf3e8fc080a2f262ad52ab",
+    "legacy_geometry.py": "f442f4c387f8fa1a956932a656e9354982e7fbafbf64d61559ae6a366236cb97"
+  },
+  "port_changes": [
+    "relative package imports",
+    "repository-relative assets and output-directory configuration",
+    "gzip map loading",
+    "32,768-step checkpoints",
+    "portable native adapter; physics/control equations reused"
+  ],
+  "algorithm_changes": false,
+  "anchoring_safety_in_training": false,
+  "gpu_backend": "MuJoCo Warp 3.11 + mjlab 1.6.1",
+  "native_backend": "MuJoCo 3.3.7",
+  "backend_variant": "GPU noslip0/MULTICCDoff; native noslip5; margins retained",
+  "contact_parity_complete": false
+}

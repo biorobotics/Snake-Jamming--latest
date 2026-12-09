@@ -1,0 +1,179 @@
+{
+  "family": "anchor",
+  "cases": 24,
+  "max_position_error": 3.491256062027048e-08,
+  "max_rotation_error": 7.106258731459647e-08,
+  "max_clearance_error": 1.4554161202606775e-07,
+  "passed": true,
+  "cases_detail": [
+    {
+      "scene_id": "extra_0600",
+      "world": 0,
+      "pos_error": 3.491256062027048e-08,
+      "rotation_error": 1.0139775130646456e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "train_w1_d1_r090",
+      "world": 1,
+      "pos_error": 2.8801429241553933e-08,
+      "rotation_error": 1.7019622600145112e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0661",
+      "world": 2,
+      "pos_error": 2.73052217503178e-08,
+      "rotation_error": 3.114696633943481e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0781",
+      "world": 3,
+      "pos_error": 1.9511703475139086e-08,
+      "rotation_error": 2.9599237616473317e-08,
+      "clearance_error": 5.949963531592939e-08
+    },
+    {
+      "scene_id": "extra_0051",
+      "world": 4,
+      "pos_error": 1.763891510631055e-08,
+      "rotation_error": 3.0212632173842735e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "train_w2_d2_r015",
+      "world": 5,
+      "pos_error": 2.843964164167545e-08,
+      "rotation_error": 3.649690616391865e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0211",
+      "world": 6,
+      "pos_error": 1.7287941411758823e-08,
+      "rotation_error": 5.353815030195719e-08,
+      "clearance_error": 7.773157788271146e-08
+    },
+    {
+      "scene_id": "train_w1_d1_r016",
+      "world": 7,
+      "pos_error": 1.804825777718122e-08,
+      "rotation_error": 7.981824701186468e-09,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "train_w1_d2_r077",
+      "world": 8,
+      "pos_error": 2.1717927345399346e-08,
+      "rotation_error": 7.647796451681899e-09,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0532",
+      "world": 9,
+      "pos_error": 2.9226540743110263e-08,
+      "rotation_error": 3.211432531013969e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_1127",
+      "world": 10,
+      "pos_error": 2.3309588703668283e-08,
+      "rotation_error": 7.106258731459647e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0469",
+      "world": 11,
+      "pos_error": 1.2783248570791272e-08,
+      "rotation_error": 3.539262088958495e-08,
+      "clearance_error": 1.4554161202606775e-07
+    },
+    {
+      "scene_id": "extra_0469",
+      "world": 0,
+      "pos_error": 1.2783248570791272e-08,
+      "rotation_error": 3.539262088958495e-08,
+      "clearance_error": 1.4554161202606775e-07
+    },
+    {
+      "scene_id": "extra_1127",
+      "world": 1,
+      "pos_error": 2.3309588703668283e-08,
+      "rotation_error": 7.106258731459647e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0532",
+      "world": 2,
+      "pos_error": 2.9226540743110263e-08,
+      "rotation_error": 3.211432531013969e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "train_w1_d2_r077",
+      "world": 3,
+      "pos_error": 2.1717927345399346e-08,
+      "rotation_error": 7.647796451681899e-09,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "train_w1_d1_r016",
+      "world": 4,
+      "pos_error": 1.804825777718122e-08,
+      "rotation_error": 7.981824701186468e-09,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0211",
+      "world": 5,
+      "pos_error": 1.7287941411758823e-08,
+      "rotation_error": 5.353815030195719e-08,
+      "clearance_error": 7.773157788271146e-08
+    },
+    {
+      "scene_id": "train_w2_d2_r015",
+      "world": 6,
+      "pos_error": 2.843964164167545e-08,
+      "rotation_error": 3.649690616391865e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0051",
+      "world": 7,
+      "pos_error": 1.763891510631055e-08,
+      "rotation_error": 3.0212632173842735e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0781",
+      "world": 8,
+      "pos_error": 1.9511703475139086e-08,
+      "rotation_error": 2.9599237616473317e-08,
+      "clearance_error": 5.949963531592939e-08
+    },
+    {
+      "scene_id": "extra_0661",
+      "world": 9,
+      "pos_error": 2.73052217503178e-08,
+      "rotation_error": 3.114696633943481e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "train_w1_d1_r090",
+      "world": 10,
+      "pos_error": 2.8801429241553933e-08,
+      "rotation_error": 1.7019622600145112e-08,
+      "clearance_error": 2.682209010451686e-09
+    },
+    {
+      "scene_id": "extra_0600",
+      "world": 11,
+      "pos_error": 3.491256062027048e-08,
+      "rotation_error": 1.0139775130646456e-08,
+      "clearance_error": 2.682209010451686e-09
+    }
+  ],
+  "utc": "2026-12-06T20:22:59.509603+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": 4096,
+  "episodes": 9,
+  "parameter_delta_l2": 2.1292619705200195,
+  "maps": 2000,
+  "percent": 25,
+  "seed": 2026,
+  "distinct_maps_visited": 17,
+  "checkpoint_sha256": "22bc5a0ba41f2e1c18e5d5a65244704d7a3ba0ef73a57115c000b98c1ececc87",
+  "cpu_portable_state_sha256": "de5171ca6d81c87f5a75ab13d566ded97e349dc46c69967f8d434b7d3ec34dcc",
+  "utc": "2026-12-09T01:42:59.093494+00:00"
+}

@@ -1,0 +1,560 @@
+{
+  "seed": 2026120802,
+  "total": 300,
+  "families": {
+    "wrap": {
+      "source": "/home/biorobotics/codex-runs/ppo12_batch_scale2_20261206/data/wrap/test.json",
+      "source_sha256": "49b112edcc4c28edcb2e2bb1a4aa2cbb1d8356ab3b8b8965f8525d14b0408ecb",
+      "source_pool": 600,
+      "features": [
+        "obstacle_area_factor",
+        "maximum_span_factor"
+      ],
+      "levels": [
+        {
+          "level": "I",
+          "source_pool_size": 200,
+          "selected": 34,
+          "score_min": 0.0,
+          "score_max": 0.32303839732888145,
+          "feature_ranges": {
+            "obstacle_area_factor": [
+              0.6533008638175818,
+              1.1489329054563568
+            ],
+            "maximum_span_factor": [
+              0.8116185083427783,
+              1.1824592128911067
+            ]
+          }
+        },
+        {
+          "level": "II",
+          "source_pool_size": 200,
+          "selected": 33,
+          "score_min": 0.323873121869783,
+          "score_max": 0.666110183639399,
+          "feature_ranges": {
+            "obstacle_area_factor": [
+              0.9912329222512838,
+              1.5339708399093226
+            ],
+            "maximum_span_factor": [
+              1.0938113637107598,
+              1.695631536793979
+            ]
+          }
+        },
+        {
+          "level": "III",
+          "source_pool_size": 200,
+          "selected": 33,
+          "score_min": 0.669449081803005,
+          "score_max": 0.996661101836394,
+          "feature_ranges": {
+            "obstacle_area_factor": [
+              1.4197640510989975,
+              2.5293950002211694
+            ],
+            "maximum_span_factor": [
+              1.528080060505253,
+              2.9156143195413797
+            ]
+          }
+        }
+      ]
+    },
+    "penetration": {
+      "source": "/home/biorobotics/codex-runs/ppo12_batch_scale2_20261206/data/penetration/test.json",
+      "source_sha256": "b72d5659410237875407d67c76d95cd3f6354a1f38e01925dfa848f5c60445c7",
+      "source_pool": 300,
+      "features": [
+        "negative_gap_m",
+        "passage_depth_m",
+        "absolute_yaw_rad",
+        "negative_initial_clearance_m"
+      ],
+      "levels": [
+        {
+          "level": "I",
+          "source_pool_size": 100,
+          "selected": 34,
+          "score_min": 0.22073578595317728,
+          "score_max": 0.44565217391304346,
+          "feature_ranges": {
+            "negative_gap_m": [
+              -0.29982977290168034,
+              -0.20332957155193698
+            ],
+            "passage_depth_m": [
+              0.040174298164078304,
+              0.13495890387716789
+            ],
+            "absolute_yaw_rad": [
+              0.0018766162669057174,
+              0.4182670350712628
+            ],
+            "negative_initial_clearance_m": [
+              -0.08907896620162781,
+              -0.030794289701027412
+            ]
+          }
+        },
+        {
+          "level": "II",
+          "source_pool_size": 100,
+          "selected": 33,
+          "score_min": 0.4456521739130435,
+          "score_max": 0.552675585284281,
+          "feature_ranges": {
+            "negative_gap_m": [
+              -0.29839864145583883,
+              -0.20052657764545
+            ],
+            "passage_depth_m": [
+              0.041124056583607,
+              0.139818194739731
+            ],
+            "absolute_yaw_rad": [
+              0.00010552421253889888,
+              0.3978397129902159
+            ],
+            "negative_initial_clearance_m": [
+              -0.08899193829100491,
+              -0.03029486664257046
+            ]
+          }
+        },
+        {
+          "level": "III",
+          "source_pool_size": 100,
+          "selected": 33,
+          "score_min": 0.5560200668896321,
+          "score_max": 0.8628762541806019,
+          "feature_ranges": {
+            "negative_gap_m": [
+              -0.2958464288142851,
+              -0.20018613832771845
+            ],
+            "passage_depth_m": [
+              0.0441224378967603,
+              0.13949900079378885
+            ],
+            "absolute_yaw_rad": [
+              0.008928151607498769,
+              0.42674780012286295
+            ],
+            "negative_initial_clearance_m": [
+              -0.08976337139553625,
+              -0.03037785178094153
+            ]
+          }
+        }
+      ]
+    },
+    "anchor": {
+      "source": "/home/biorobotics/codex-runs/ppo12_batch_scale2_20261206/data/anchor/test.json",
+      "source_sha256": "e633b43e1e24ef0651a38b429ac63ba5e8adbf68c2340e1d752c9802103c9e31",
+      "source_pool": 120,
+      "features": [
+        "negative_gap_m",
+        "relative_goal_depth",
+        "absolute_entry_angle_rad",
+        "relative_goal_lateral_offset"
+      ],
+      "levels": [
+        {
+          "level": "I",
+          "source_pool_size": 40,
+          "selected": 34,
+          "score_min": 0.1785714285714286,
+          "score_max": 0.411764705882353,
+          "feature_ranges": {
+            "negative_gap_m": [
+              -0.14979269797739514,
+              -0.08552031686265618
+            ],
+            "relative_goal_depth": [
+              0.22047453284417287,
+              0.6847536845334767
+            ],
+            "absolute_entry_angle_rad": [
+              0.04075000917748828,
+              0.5800158050981987
+            ],
+            "relative_goal_lateral_offset": [
+              0.0,
+              6.158921085670142e-16
+            ]
+          }
+        },
+        {
+          "level": "II",
+          "source_pool_size": 40,
+          "selected": 33,
+          "score_min": 0.4243697478991597,
+          "score_max": 0.569327731092437,
+          "feature_ranges": {
+            "negative_gap_m": [
+              -0.1460817033050354,
+              -0.0874165247527618
+            ],
+            "relative_goal_depth": [
+              0.22193461510889542,
+              0.7032091986809852
+            ],
+            "absolute_entry_angle_rad": [
+              0.0600485698218668,
+              0.5971433878158272
+            ],
+            "relative_goal_lateral_offset": [
+              0.0,
+              9.643840966363312e-16
+            ]
+          }
+        },
+        {
+          "level": "III",
+          "source_pool_size": 40,
+          "selected": 33,
+          "score_min": 0.5714285714285714,
+          "score_max": 0.861344537815126,
+          "feature_ranges": {
+            "negative_gap_m": [
+              -0.13237942672964792,
+              -0.08105381153632858
+            ],
+            "relative_goal_depth": [
+              0.21463699725401925,
+              0.6825682323816907
+            ],
+            "absolute_entry_angle_rad": [
+              0.10368237162942662,
+              0.6028832558898395
+            ],
+            "relative_goal_lateral_offset": [
+              0.0,
+              9.333323090104613e-16
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "selection_by_policy_success": false,
+  "training_use": false,
+  "evaluation_purpose": "Additional frozen-policy diagnostic test, not checkpoint selection",
+  "score_definition": "Within each task: equally weighted mean of empirical percentile ranks of geometric severity features. Higher = relatively more challenging geometry. Divide sorted source pool into equal-sized thirds; ties by source ID. This is not calibrated policy difficulty or a continuous-path certificate.",
+  "per_family_level_counts": {
+    "I": 34,
+    "II": 33,
+    "III": 33
+  },
+  "source_reuse": "Existing original test splits; different physical maps from current training and mixed test500",
+  "success": "Original 2cm reaching + whole-body collision/joint/2Nm torque constraints; gate traversal or front entry where applicable; no terminal speed requirement; fixed anchor without contact/slip dynamics",
+  "dataset_sha256": "c3230c7916d34c5ec02eb9b4b8c84328a2a2972d287398d66831df6e580942d2",
+  "scene_ids": [
+    "single300_penetration_test_106",
+    "single300_anchor_test_w0_d0_r003",
+    "single300_anchor_test_w1_d2_r000",
+    "single300_penetration_test_174",
+    "single300_anchor_test_w2_d2_r006",
+    "single300_penetration_test_251",
+    "single300_anchor_test_w3_d0_r006",
+    "single300_wrap_test_443",
+    "single300_anchor_test_w1_d0_r007",
+    "single300_anchor_test_w1_d0_r000",
+    "single300_wrap_test_298",
+    "single300_anchor_test_w2_d2_r008",
+    "single300_wrap_test_007",
+    "single300_penetration_test_239",
+    "single300_wrap_test_445",
+    "single300_wrap_test_506",
+    "single300_anchor_test_w1_d0_r002",
+    "single300_anchor_test_w1_d0_r009",
+    "single300_anchor_test_w1_d1_r001",
+    "single300_anchor_test_w3_d0_r002",
+    "single300_anchor_test_w2_d0_r005",
+    "single300_anchor_test_w0_d1_r008",
+    "single300_wrap_test_479",
+    "single300_wrap_test_097",
+    "single300_wrap_test_305",
+    "single300_penetration_test_195",
+    "single300_penetration_test_183",
+    "single300_penetration_test_286",
+    "single300_wrap_test_069",
+    "single300_penetration_test_223",
+    "single300_penetration_test_281",
+    "single300_penetration_test_085",
+    "single300_penetration_test_104",
+    "single300_penetration_test_098",
+    "single300_wrap_test_483",
+    "single300_wrap_test_084",
+    "single300_anchor_test_w1_d1_r002",
+    "single300_wrap_test_360",
+    "single300_anchor_test_w0_d0_r005",
+    "single300_wrap_test_355",
+    "single300_anchor_test_w3_d1_r004",
+    "single300_anchor_test_w0_d0_r000",
+    "single300_penetration_test_037",
+    "single300_penetration_test_247",
+    "single300_wrap_test_295",
+    "single300_wrap_test_537",
+    "single300_penetration_test_000",
+    "single300_anchor_test_w1_d2_r007",
+    "single300_wrap_test_392",
+    "single300_wrap_test_498",
+    "single300_wrap_test_399",
+    "single300_anchor_test_w0_d0_r004",
+    "single300_penetration_test_046",
+    "single300_wrap_test_352",
+    "single300_penetration_test_045",
+    "single300_anchor_test_w2_d0_r003",
+    "single300_penetration_test_140",
+    "single300_penetration_test_266",
+    "single300_wrap_test_155",
+    "single300_wrap_test_463",
+    "single300_anchor_test_w0_d0_r008",
+    "single300_anchor_test_w0_d1_r005",
+    "single300_wrap_test_104",
+    "single300_penetration_test_082",
+    "single300_anchor_test_w1_d0_r005",
+    "single300_penetration_test_294",
+    "single300_penetration_test_249",
+    "single300_wrap_test_387",
+    "single300_wrap_test_114",
+    "single300_anchor_test_w2_d1_r008",
+    "single300_anchor_test_w1_d1_r007",
+    "single300_penetration_test_237",
+    "single300_wrap_test_253",
+    "single300_penetration_test_079",
+    "single300_anchor_test_w2_d1_r009",
+    "single300_wrap_test_533",
+    "single300_anchor_test_w3_d1_r002",
+    "single300_penetration_test_129",
+    "single300_penetration_test_221",
+    "single300_anchor_test_w0_d2_r008",
+    "single300_wrap_test_268",
+    "single300_anchor_test_w3_d0_r004",
+    "single300_anchor_test_w3_d2_r003",
+    "single300_anchor_test_w2_d2_r003",
+    "single300_anchor_test_w2_d1_r005",
+    "single300_anchor_test_w3_d1_r000",
+    "single300_wrap_test_280",
+    "single300_wrap_test_432",
+    "single300_wrap_test_377",
+    "single300_penetration_test_242",
+    "single300_penetration_test_123",
+    "single300_penetration_test_051",
+    "single300_wrap_test_028",
+    "single300_wrap_test_285",
+    "single300_penetration_test_044",
+    "single300_wrap_test_105",
+    "single300_penetration_test_075",
+    "single300_penetration_test_241",
+    "single300_anchor_test_w0_d2_r005",
+    "single300_penetration_test_100",
+    "single300_anchor_test_w2_d0_r009",
+    "single300_wrap_test_194",
+    "single300_wrap_test_215",
+    "single300_anchor_test_w2_d2_r002",
+    "single300_anchor_test_w3_d0_r003",
+    "single300_wrap_test_578",
+    "single300_wrap_test_471",
+    "single300_anchor_test_w2_d1_r001",
+    "single300_wrap_test_180",
+    "single300_wrap_test_367",
+    "single300_penetration_test_290",
+    "single300_penetration_test_111",
+    "single300_penetration_test_194",
+    "single300_anchor_test_w3_d0_r001",
+    "single300_wrap_test_368",
+    "single300_penetration_test_298",
+    "single300_penetration_test_024",
+    "single300_wrap_test_228",
+    "single300_wrap_test_070",
+    "single300_penetration_test_116",
+    "single300_wrap_test_573",
+    "single300_wrap_test_523",
+    "single300_anchor_test_w1_d2_r006",
+    "single300_wrap_test_550",
+    "single300_penetration_test_054",
+    "single300_penetration_test_001",
+    "single300_anchor_test_w0_d1_r009",
+    "single300_penetration_test_184",
+    "single300_wrap_test_166",
+    "single300_wrap_test_309",
+    "single300_penetration_test_062",
+    "single300_anchor_test_w1_d0_r004",
+    "single300_wrap_test_130",
+    "single300_penetration_test_255",
+    "single300_penetration_test_176",
+    "single300_penetration_test_095",
+    "single300_wrap_test_497",
+    "single300_anchor_test_w2_d2_r000",
+    "single300_wrap_test_261",
+    "single300_anchor_test_w1_d0_r001",
+    "single300_wrap_test_499",
+    "single300_anchor_test_w1_d2_r005",
+    "single300_anchor_test_w1_d1_r003",
+    "single300_wrap_test_505",
+    "single300_wrap_test_418",
+    "single300_wrap_test_375",
+    "single300_wrap_test_126",
+    "single300_wrap_test_439",
+    "single300_wrap_test_516",
+    "single300_penetration_test_219",
+    "single300_anchor_test_w3_d2_r007",
+    "single300_anchor_test_w0_d1_r006",
+    "single300_anchor_test_w3_d2_r005",
+    "single300_penetration_test_268",
+    "single300_wrap_test_135",
+    "single300_penetration_test_039",
+    "single300_anchor_test_w2_d1_r007",
+    "single300_anchor_test_w3_d2_r009",
+    "single300_wrap_test_179",
+    "single300_penetration_test_256",
+    "single300_anchor_test_w0_d2_r007",
+    "single300_penetration_test_263",
+    "single300_wrap_test_464",
+    "single300_anchor_test_w2_d0_r004",
+    "single300_wrap_test_250",
+    "single300_wrap_test_195",
+    "single300_anchor_test_w3_d2_r004",
+    "single300_wrap_test_283",
+    "single300_penetration_test_006",
+    "single300_anchor_test_w3_d1_r009",
+    "single300_penetration_test_119",
+    "single300_wrap_test_033",
+    "single300_penetration_test_200",
+    "single300_wrap_test_436",
+    "single300_penetration_test_277",
+    "single300_penetration_test_157",
+    "single300_wrap_test_555",
+    "single300_anchor_test_w0_d0_r006",
+    "single300_penetration_test_236",
+    "single300_wrap_test_482",
+    "single300_wrap_test_342",
+    "single300_anchor_test_w0_d2_r001",
+    "single300_penetration_test_149",
+    "single300_wrap_test_111",
+    "single300_anchor_test_w3_d0_r009",
+    "single300_anchor_test_w1_d2_r004",
+    "single300_anchor_test_w3_d1_r006",
+    "single300_wrap_test_101",
+    "single300_wrap_test_494",
+    "single300_penetration_test_088",
+    "single300_penetration_test_060",
+    "single300_wrap_test_137",
+    "single300_wrap_test_062",
+    "single300_anchor_test_w0_d1_r003",
+    "single300_penetration_test_209",
+    "single300_penetration_test_226",
+    "single300_penetration_test_030",
+    "single300_anchor_test_w1_d0_r003",
+    "single300_penetration_test_022",
+    "single300_penetration_test_267",
+    "single300_penetration_test_169",
+    "single300_penetration_test_163",
+    "single300_penetration_test_283",
+    "single300_wrap_test_547",
+    "single300_penetration_test_142",
+    "single300_penetration_test_127",
+    "single300_penetration_test_208",
+    "single300_wrap_test_217",
+    "single300_penetration_test_083",
+    "single300_penetration_test_114",
+    "single300_penetration_test_068",
+    "single300_penetration_test_049",
+    "single300_penetration_test_288",
+    "single300_wrap_test_017",
+    "single300_wrap_test_041",
+    "single300_penetration_test_120",
+    "single300_penetration_test_175",
+    "single300_wrap_test_449",
+    "single300_wrap_test_347",
+    "single300_anchor_test_w3_d2_r008",
+    "single300_wrap_test_174",
+    "single300_anchor_test_w3_d1_r007",
+    "single300_anchor_test_w1_d2_r001",
+    "single300_penetration_test_005",
+    "single300_anchor_test_w3_d1_r001",
+    "single300_penetration_test_115",
+    "single300_anchor_test_w0_d1_r000",
+    "single300_anchor_test_w2_d2_r004",
+    "single300_anchor_test_w0_d2_r002",
+    "single300_penetration_test_272",
+    "single300_anchor_test_w2_d2_r005",
+    "single300_wrap_test_252",
+    "single300_penetration_test_245",
+    "single300_wrap_test_232",
+    "single300_anchor_test_w0_d0_r002",
+    "single300_wrap_test_245",
+    "single300_anchor_test_w0_d1_r002",
+    "single300_anchor_test_w1_d1_r004",
+    "single300_anchor_test_w2_d1_r006",
+    "single300_penetration_test_204",
+    "single300_penetration_test_047",
+    "single300_wrap_test_175",
+    "single300_penetration_test_197",
+    "single300_wrap_test_321",
+    "single300_penetration_test_069",
+    "single300_penetration_test_243",
+    "single300_anchor_test_w3_d1_r003",
+    "single300_anchor_test_w2_d0_r002",
+    "single300_anchor_test_w0_d0_r001",
+    "single300_wrap_test_510",
+    "single300_anchor_test_w1_d2_r008",
+    "single300_anchor_test_w0_d2_r006",
+    "single300_penetration_test_193",
+    "single300_penetration_test_050",
+    "single300_anchor_test_w3_d0_r005",
+    "single300_penetration_test_181",
+    "single300_wrap_test_586",
+    "single300_penetration_test_186",
+    "single300_wrap_test_381",
+    "single300_anchor_test_w0_d2_r000",
+    "single300_penetration_test_248",
+    "single300_anchor_test_w0_d2_r009",
+    "single300_wrap_test_453",
+    "single300_wrap_test_098",
+    "single300_anchor_test_w0_d2_r003",
+    "single300_anchor_test_w1_d1_r009",
+    "single300_anchor_test_w2_d2_r009",
+    "single300_penetration_test_053",
+    "single300_anchor_test_w3_d0_r000",
+    "single300_wrap_test_514",
+    "single300_wrap_test_146",
+    "single300_anchor_test_w1_d1_r000",
+    "single300_wrap_test_437",
+    "single300_penetration_test_133",
+    "single300_wrap_test_329",
+    "single300_anchor_test_w3_d1_r008",
+    "single300_anchor_test_w1_d2_r009",
+    "single300_penetration_test_199",
+    "single300_penetration_test_261",
+    "single300_anchor_test_w3_d0_r007",
+    "single300_wrap_test_205",
+    "single300_anchor_test_w1_d2_r002",
+    "single300_penetration_test_250",
+    "single300_wrap_test_109",
+    "single300_anchor_test_w0_d0_r007",
+    "single300_penetration_test_259",
+    "single300_anchor_test_w3_d2_r000",
+    "single300_anchor_test_w0_d2_r004",
+    "single300_anchor_test_w2_d0_r000",
+    "single300_wrap_test_211",
+    "single300_wrap_test_308",
+    "single300_anchor_test_w3_d1_r005",
+    "single300_wrap_test_315",
+    "single300_anchor_test_w3_d2_r006",
+    "single300_anchor_test_w1_d1_r006",
+    "single300_wrap_test_050",
+    "single300_penetration_test_064",
+    "single300_anchor_test_w3_d2_r002",
+    "single300_anchor_test_w2_d1_r003",
+    "single300_penetration_test_020"
+  ],
+  "current_training_disjoint": true,
+  "current_mixed_test500_disjoint": true
+}

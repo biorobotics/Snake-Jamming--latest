@@ -1,0 +1,11 @@
+{
+  "execution_time_s": 2.0599999999999947,
+  "final_goal_error_m": 0.019365294270173434,
+  "maximum_actuator_torque_nm": 1.5894857997698293,
+  "maximum_estimated_torque_nm": 1.6620735736635976,
+  "terminal_tip_speed_m_s": 0.12444215590717321,
+  "status": "success",
+  "validated_success": true,
+  "collision_count": 0,
+  "joint_limit_violations": 0
+}

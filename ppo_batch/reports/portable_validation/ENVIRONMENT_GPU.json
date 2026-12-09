@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "mujoco": "3.11.0",
+    "mujoco-warp": "3.11.0",
+    "warp-lang": "1.20.0",
+    "mjlab": "1.6.1",
+    "torch": "2.14.1+cu126",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "torch_cuda": "12.6"
+}

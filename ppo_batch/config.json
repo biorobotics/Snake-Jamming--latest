@@ -1,0 +1,101 @@
+{
+  "study": "PPO1.2 mixed and single-task pool-size study",
+  "training_pool": 8000,
+  "test_maps": 2000,
+  "validation_maps": 500,
+  "training_composition": {
+    "mixed": 4000,
+    "wrap": 1334,
+    "penetration": 1333,
+    "anchor": 1333
+  },
+  "mixed_composition": {
+    "wrap_gate_cavity": 0.5,
+    "wrap_gate": 0.1666666667,
+    "wrap_cavity": 0.1666666667,
+    "gate_cavity": 0.1666666666
+  },
+  "phases": [
+    [
+      25,
+      50,
+      75
+    ],
+    [
+      30,
+      40,
+      60,
+      80
+    ]
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "timesteps_each": 2097152,
+  "checkpoint_interval": 32768,
+  "validation_schedule": "final checkpoint only, separate from primary test",
+  "evaluation_workers": 2,
+  "subset_order_seed": 2026120701,
+  "generation_seed": 202612070000000,
+  "source_checkpoint_sha256": "8cda003df0b8c0228ccfba98176f8c8f5f15a5a781538db1802955067edac4c2",
+  "primary_checkpoint": "final fixed budget, never chosen using test results",
+  "initialization": "registered original PPO1.2 weights, fresh Adam for every run; fine-tuning, not training from scratch",
+  "training_backend": "mjlab / MuJoCo Warp GPU dynamics, independent PPO policies, two RTX2080 devices",
+  "evaluation_backend": "independent native MuJoCo3.3.7, strict whole-body STL collision",
+  "invariants": {
+    "modules": 12,
+    "dof": 6,
+    "torque_limit_nm": 2,
+    "command_magnitude": 0,
+    "command_change": 0.0005,
+    "clearance_cost": 0,
+    "obstacle_reward": "approach_velocity",
+    "collision_training_termination": true,
+    "control_dt_s": 0.02,
+    "physics_dt_s": 0.002,
+    "episode_cap_s": 30,
+    "anchoring_safety": false,
+    "goal_tolerance_m": 0.02,
+    "position_success_requires_low_speed": false,
+    "observation_dimension": 97,
+    "action_dimension": 6,
+    "slow_speed_reward": false
+  },
+  "ppo": {
+    "workers": 4,
+    "n_steps": 256,
+    "batch_size": 256,
+    "n_epochs": 8,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ent_coef": 0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "clip_range": 0.2,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    }
+  },
+  "backend_differences": [
+    "GPU noslip=0, native noslip=5",
+    "GPU MULTICCD off; margins retained",
+    "exact projected convex-hull clearance observations on both backends"
+  ],
+  "admission": "initial and terminal whole-body collision-free FK witness, joint bounds and sandbox; never policy success; not a continuous path certificate",
+  "statistics": "Per checkpoint: successes / the same fixed 500 mixed test maps; validation100 separate; single-task300 separately stratified; six-seed mean and sample SD; no multi-checkpoint oracle.",
+  "planned_training_transitions": 88080384,
+  "planned_primary_test_rollouts": 84000,
+  "evaluation_scope": "fixed mixed test500 / validation100 plus single-task300, separately reported",
+  "requested_primary_test_rollouts": 21000,
+  "requested_validation_rollouts": 4200,
+  "requested_single_task_rollouts_including_frozen": 12900
+}

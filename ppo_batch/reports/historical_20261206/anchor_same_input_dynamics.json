@@ -1,0 +1,589 @@
+{
+  "family": "anchor",
+  "states": 64,
+  "identical_q_dq_ddq_inputs": true,
+  "rne_max_error_nm": 1.7228948783198916e-06,
+  "rne_passed": true,
+  "worst_forward_acceleration_error_rad_s2": 0.0004436908780700577,
+  "worst_forward_velocity_error_rad_s": 1.695375024812762e-07,
+  "source_model_options": "same noslip0 MULTICCDoff on CPU/GPU",
+  "states_detail": [
+    {
+      "source_step": 0,
+      "source_status": "running",
+      "rne_error_nm": 1.7228948783198916e-06,
+      "one_step_acceleration_error_rad_s2": 2.4961920676247473e-05,
+      "one_step_velocity_error_rad_s": 2.3979303875876212e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 2,
+      "source_status": "running",
+      "rne_error_nm": 2.616617804651611e-07,
+      "one_step_acceleration_error_rad_s2": 9.045931702811316e-06,
+      "one_step_velocity_error_rad_s": 1.7986342470965866e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 5,
+      "source_status": "running",
+      "rne_error_nm": 2.573624158230814e-07,
+      "one_step_acceleration_error_rad_s2": 6.936754742181694e-05,
+      "one_step_velocity_error_rad_s": 3.474655271840099e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 8,
+      "source_status": "running",
+      "rne_error_nm": 1.6485147735778583e-07,
+      "one_step_acceleration_error_rad_s2": 9.071148724312805e-05,
+      "one_step_velocity_error_rad_s": 2.3803258697441265e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 11,
+      "source_status": "running",
+      "rne_error_nm": 1.3470664117498643e-07,
+      "one_step_acceleration_error_rad_s2": 4.879437534643927e-05,
+      "one_step_velocity_error_rad_s": 3.145392957204507e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 14,
+      "source_status": "running",
+      "rne_error_nm": 1.2666775384140294e-07,
+      "one_step_acceleration_error_rad_s2": 1.9099850815343378e-05,
+      "one_step_velocity_error_rad_s": 1.85321578083375e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 17,
+      "source_status": "running",
+      "rne_error_nm": 1.3489564176794033e-07,
+      "one_step_acceleration_error_rad_s2": 7.532178776470388e-05,
+      "one_step_velocity_error_rad_s": 2.9766562104072136e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 19,
+      "source_status": "running",
+      "rne_error_nm": 1.5406903053349907e-06,
+      "one_step_acceleration_error_rad_s2": 8.601427170784604e-05,
+      "one_step_velocity_error_rad_s": 3.802689141352289e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 22,
+      "source_status": "running",
+      "rne_error_nm": 2.7488518727913913e-07,
+      "one_step_acceleration_error_rad_s2": 0.00013058208360661183,
+      "one_step_velocity_error_rad_s": 4.54567952168361e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 25,
+      "source_status": "running",
+      "rne_error_nm": 4.2481917672532177e-07,
+      "one_step_acceleration_error_rad_s2": 8.272959601907104e-05,
+      "one_step_velocity_error_rad_s": 4.721704041643626e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 28,
+      "source_status": "running",
+      "rne_error_nm": 4.939643027945806e-07,
+      "one_step_acceleration_error_rad_s2": 0.0003066327611567221,
+      "one_step_velocity_error_rad_s": 6.338806068928449e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 31,
+      "source_status": "running",
+      "rne_error_nm": 1.531278526201163e-07,
+      "one_step_acceleration_error_rad_s2": 9.178163983314391e-05,
+      "one_step_velocity_error_rad_s": 4.891915905691491e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 34,
+      "source_status": "running",
+      "rne_error_nm": 8.518094096743312e-08,
+      "one_step_acceleration_error_rad_s2": 9.844528946967301e-05,
+      "one_step_velocity_error_rad_s": 4.722304858262305e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 36,
+      "source_status": "running",
+      "rne_error_nm": 5.761056764974626e-08,
+      "one_step_acceleration_error_rad_s2": 0.00016586450811484355,
+      "one_step_velocity_error_rad_s": 5.762755206362158e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 39,
+      "source_status": "running",
+      "rne_error_nm": 1.981947397311501e-07,
+      "one_step_acceleration_error_rad_s2": 0.00026628996640658525,
+      "one_step_velocity_error_rad_s": 8.594898154301589e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 42,
+      "source_status": "running",
+      "rne_error_nm": 1.470627861710483e-07,
+      "one_step_acceleration_error_rad_s2": 0.0004297992251693916,
+      "one_step_velocity_error_rad_s": 1.1056959170474556e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 45,
+      "source_status": "running",
+      "rne_error_nm": 2.9533825940397662e-08,
+      "one_step_acceleration_error_rad_s2": 0.000166601478246875,
+      "one_step_velocity_error_rad_s": 6.360180276887561e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 48,
+      "source_status": "running",
+      "rne_error_nm": 6.724821144388216e-08,
+      "one_step_acceleration_error_rad_s2": 0.0002718060906694575,
+      "one_step_velocity_error_rad_s": 7.94824078220735e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 51,
+      "source_status": "running",
+      "rne_error_nm": 9.626474484214498e-08,
+      "one_step_acceleration_error_rad_s2": 0.0001530733588737121,
+      "one_step_velocity_error_rad_s": 5.235665956337954e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 53,
+      "source_status": "running",
+      "rne_error_nm": 3.8567929072641505e-08,
+      "one_step_acceleration_error_rad_s2": 0.0003930877358459539,
+      "one_step_velocity_error_rad_s": 1.07504376234413e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 56,
+      "source_status": "running",
+      "rne_error_nm": 4.3950628025868355e-08,
+      "one_step_acceleration_error_rad_s2": 0.0003093513909975809,
+      "one_step_velocity_error_rad_s": 1.1283418183127836e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 59,
+      "source_status": "running",
+      "rne_error_nm": 6.428727417073787e-08,
+      "one_step_acceleration_error_rad_s2": 0.00031564700528052825,
+      "one_step_velocity_error_rad_s": 7.144905261879941e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 62,
+      "source_status": "running",
+      "rne_error_nm": 9.581819204740327e-08,
+      "one_step_acceleration_error_rad_s2": 0.0002448843623478192,
+      "one_step_velocity_error_rad_s": 3.711518919979895e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 65,
+      "source_status": "running",
+      "rne_error_nm": 7.20197028680758e-08,
+      "one_step_acceleration_error_rad_s2": 0.0003197405822277233,
+      "one_step_velocity_error_rad_s": 9.694115749026011e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 68,
+      "source_status": "running",
+      "rne_error_nm": 6.157175524990066e-08,
+      "one_step_acceleration_error_rad_s2": 0.0003498443033240761,
+      "one_step_velocity_error_rad_s": 1.0458933008550275e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 71,
+      "source_status": "running",
+      "rne_error_nm": 5.319472728970709e-08,
+      "one_step_acceleration_error_rad_s2": 0.0002015087731317422,
+      "one_step_velocity_error_rad_s": 9.306351084203968e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 73,
+      "source_status": "running",
+      "rne_error_nm": 4.235995998413955e-07,
+      "one_step_acceleration_error_rad_s2": 0.000218118759548247,
+      "one_step_velocity_error_rad_s": 7.21009371096315e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 76,
+      "source_status": "running",
+      "rne_error_nm": 7.187315320678067e-08,
+      "one_step_acceleration_error_rad_s2": 0.00023654134693007478,
+      "one_step_velocity_error_rad_s": 9.985984239513357e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 79,
+      "source_status": "running",
+      "rne_error_nm": 4.562905941973838e-08,
+      "one_step_acceleration_error_rad_s2": 0.00034353772000006444,
+      "one_step_velocity_error_rad_s": 1.3463815884406927e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 82,
+      "source_status": "running",
+      "rne_error_nm": 2.3841285679004898e-07,
+      "one_step_acceleration_error_rad_s2": 0.0004436908780700577,
+      "one_step_velocity_error_rad_s": 1.695375024812762e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 85,
+      "source_status": "running",
+      "rne_error_nm": 1.5824414889564764e-07,
+      "one_step_acceleration_error_rad_s2": 0.0001681137971160096,
+      "one_step_velocity_error_rad_s": 9.688200508506384e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 88,
+      "source_status": "running",
+      "rne_error_nm": 1.7228948783198916e-06,
+      "one_step_acceleration_error_rad_s2": 2.4961920676247473e-05,
+      "one_step_velocity_error_rad_s": 2.3979303875876212e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 90,
+      "source_status": "running",
+      "rne_error_nm": 2.616617804651611e-07,
+      "one_step_acceleration_error_rad_s2": 9.045931702811316e-06,
+      "one_step_velocity_error_rad_s": 1.7986342470965866e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 93,
+      "source_status": "running",
+      "rne_error_nm": 2.573624158230814e-07,
+      "one_step_acceleration_error_rad_s2": 6.936754742181694e-05,
+      "one_step_velocity_error_rad_s": 3.474655271840099e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 96,
+      "source_status": "running",
+      "rne_error_nm": 1.6485147735778583e-07,
+      "one_step_acceleration_error_rad_s2": 9.071148724312805e-05,
+      "one_step_velocity_error_rad_s": 2.3803258697441265e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 99,
+      "source_status": "running",
+      "rne_error_nm": 1.3470664117498643e-07,
+      "one_step_acceleration_error_rad_s2": 4.879437534643927e-05,
+      "one_step_velocity_error_rad_s": 3.145392957204507e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 102,
+      "source_status": "running",
+      "rne_error_nm": 1.2666775384140294e-07,
+      "one_step_acceleration_error_rad_s2": 1.9099850815343378e-05,
+      "one_step_velocity_error_rad_s": 1.85321578083375e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 105,
+      "source_status": "running",
+      "rne_error_nm": 1.3489564176794033e-07,
+      "one_step_acceleration_error_rad_s2": 7.532178776470388e-05,
+      "one_step_velocity_error_rad_s": 2.9766562104072136e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 107,
+      "source_status": "running",
+      "rne_error_nm": 1.5406903053349907e-06,
+      "one_step_acceleration_error_rad_s2": 8.601427170784604e-05,
+      "one_step_velocity_error_rad_s": 3.802689141352289e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 110,
+      "source_status": "running",
+      "rne_error_nm": 2.7488518727913913e-07,
+      "one_step_acceleration_error_rad_s2": 0.00013058208360661183,
+      "one_step_velocity_error_rad_s": 4.54567952168361e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 113,
+      "source_status": "running",
+      "rne_error_nm": 4.2481917672532177e-07,
+      "one_step_acceleration_error_rad_s2": 8.272959601907104e-05,
+      "one_step_velocity_error_rad_s": 4.721704041643626e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 116,
+      "source_status": "running",
+      "rne_error_nm": 4.939643027945806e-07,
+      "one_step_acceleration_error_rad_s2": 0.0003066327611567221,
+      "one_step_velocity_error_rad_s": 6.338806068928449e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 119,
+      "source_status": "running",
+      "rne_error_nm": 1.531278526201163e-07,
+      "one_step_acceleration_error_rad_s2": 9.178163983314391e-05,
+      "one_step_velocity_error_rad_s": 4.891915905691491e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 122,
+      "source_status": "running",
+      "rne_error_nm": 8.518094096743312e-08,
+      "one_step_acceleration_error_rad_s2": 9.844528946967301e-05,
+      "one_step_velocity_error_rad_s": 4.722304858262305e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 125,
+      "source_status": "running",
+      "rne_error_nm": 7.689848002812028e-08,
+      "one_step_acceleration_error_rad_s2": 0.00022015389289986587,
+      "one_step_velocity_error_rad_s": 7.249811195819689e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 127,
+      "source_status": "running",
+      "rne_error_nm": 1.981947397311501e-07,
+      "one_step_acceleration_error_rad_s2": 0.00026628996640658525,
+      "one_step_velocity_error_rad_s": 8.594898154301589e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 130,
+      "source_status": "running",
+      "rne_error_nm": 1.470627861710483e-07,
+      "one_step_acceleration_error_rad_s2": 0.0004297992251693916,
+      "one_step_velocity_error_rad_s": 1.1056959170474556e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 133,
+      "source_status": "running",
+      "rne_error_nm": 2.9533825940397662e-08,
+      "one_step_acceleration_error_rad_s2": 0.000166601478246875,
+      "one_step_velocity_error_rad_s": 6.360180276887561e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 136,
+      "source_status": "running",
+      "rne_error_nm": 6.724821144388216e-08,
+      "one_step_acceleration_error_rad_s2": 0.0002718060906694575,
+      "one_step_velocity_error_rad_s": 7.94824078220735e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 139,
+      "source_status": "running",
+      "rne_error_nm": 9.626474484214498e-08,
+      "one_step_acceleration_error_rad_s2": 0.0001530733588737121,
+      "one_step_velocity_error_rad_s": 5.235665956337954e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 142,
+      "source_status": "running",
+      "rne_error_nm": 5.430272875805997e-08,
+      "one_step_acceleration_error_rad_s2": 0.00019611246572637242,
+      "one_step_velocity_error_rad_s": 7.308269384109778e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 144,
+      "source_status": "running",
+      "rne_error_nm": 4.3950628025868355e-08,
+      "one_step_acceleration_error_rad_s2": 0.0003093513909975809,
+      "one_step_velocity_error_rad_s": 1.1283418183127836e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 147,
+      "source_status": "running",
+      "rne_error_nm": 6.428727417073787e-08,
+      "one_step_acceleration_error_rad_s2": 0.00031564700528052825,
+      "one_step_velocity_error_rad_s": 7.144905261879941e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 150,
+      "source_status": "running",
+      "rne_error_nm": 9.581819204740327e-08,
+      "one_step_acceleration_error_rad_s2": 0.0002448843623478192,
+      "one_step_velocity_error_rad_s": 3.711518919979895e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 153,
+      "source_status": "running",
+      "rne_error_nm": 7.20197028680758e-08,
+      "one_step_acceleration_error_rad_s2": 0.0003197405822277233,
+      "one_step_velocity_error_rad_s": 9.694115749026011e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 156,
+      "source_status": "running",
+      "rne_error_nm": 6.157175524990066e-08,
+      "one_step_acceleration_error_rad_s2": 0.0003498443033240761,
+      "one_step_velocity_error_rad_s": 1.0458933008550275e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 159,
+      "source_status": "running",
+      "rne_error_nm": 5.319472728970709e-08,
+      "one_step_acceleration_error_rad_s2": 0.0002015087731317422,
+      "one_step_velocity_error_rad_s": 9.306351084203968e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 161,
+      "source_status": "running",
+      "rne_error_nm": 4.235995998413955e-07,
+      "one_step_acceleration_error_rad_s2": 0.000218118759548247,
+      "one_step_velocity_error_rad_s": 7.21009371096315e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 164,
+      "source_status": "running",
+      "rne_error_nm": 7.187315320678067e-08,
+      "one_step_acceleration_error_rad_s2": 0.00023654134693007478,
+      "one_step_velocity_error_rad_s": 9.985984239513357e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 167,
+      "source_status": "running",
+      "rne_error_nm": 4.562905941973838e-08,
+      "one_step_acceleration_error_rad_s2": 0.00034353772000006444,
+      "one_step_velocity_error_rad_s": 1.3463815884406927e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 170,
+      "source_status": "running",
+      "rne_error_nm": 2.3841285679004898e-07,
+      "one_step_acceleration_error_rad_s2": 0.0004436908780700577,
+      "one_step_velocity_error_rad_s": 1.695375024812762e-07,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 173,
+      "source_status": "running",
+      "rne_error_nm": 1.5824414889564764e-07,
+      "one_step_acceleration_error_rad_s2": 0.0001681137971160096,
+      "one_step_velocity_error_rad_s": 9.688200508506384e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 176,
+      "source_status": "running",
+      "rne_error_nm": 1.7228948783198916e-06,
+      "one_step_acceleration_error_rad_s2": 2.4961920676247473e-05,
+      "one_step_velocity_error_rad_s": 2.3979303875876212e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    },
+    {
+      "source_step": 179,
+      "source_status": "running",
+      "rne_error_nm": 4.385546383822714e-07,
+      "one_step_acceleration_error_rad_s2": 2.564498311230512e-05,
+      "one_step_velocity_error_rad_s": 2.8981166841357542e-08,
+      "native_contacts": [],
+      "gpu_contacts": []
+    }
+  ],
+  "utc": "2026-12-06T20:45:41.452991+00:00"
+}
