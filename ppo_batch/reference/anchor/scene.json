@@ -1,0 +1,174 @@
+{
+  "anchor": [
+    0.020000000000000004,
+    0.0
+  ],
+  "corridor": {
+    "axis": [
+      0.1884682238744708,
+      0.9820792883416299
+    ],
+    "depth_bin": 0,
+    "entry_center": [
+      0.3782253114512393,
+      0.14810188219127937
+    ],
+    "gap_m": 0.08552031686265618,
+    "goal_depth_fraction": 0.259751387029422,
+    "goal_depth_m": 0.08268392060094702,
+    "goal_sampling_depth_m": 0.31831945748794566,
+    "lateral": [
+      0.9820792883416299,
+      -0.1884682238744708
+    ],
+    "minimum_insertion_m": 0.03,
+    "physical_wall_length_m": 1.443656328824592,
+    "usable_depth_m": 0.35831945748794564,
+    "wall_thickness_m": 0.015510075901520648,
+    "width_bin": 0
+  },
+  "difficulty": "I",
+  "difficulty_features": {
+    "absolute_entry_angle_rad": 0.18960218484375901,
+    "negative_gap_m": -0.08552031686265618,
+    "relative_goal_depth": 0.2307547605162598,
+    "relative_goal_lateral_offset": 0.0
+  },
+  "difficulty_score": 0.31722689075630256,
+  "endpoint_audit": {
+    "checks": {
+      "goal": {
+        "collision_free": true,
+        "contacts": [],
+        "in_map": true,
+        "joint_limits": true,
+        "tip": [
+          0.39380860310951143,
+          0.22930404809081703
+        ]
+      },
+      "start": {
+        "collision_free": true,
+        "contacts": [],
+        "in_map": true,
+        "joint_limits": true,
+        "tip": [
+          0.6336639999999999,
+          -6.501084393040202e-13
+        ]
+      }
+    },
+    "goal": [
+      0.39380860310987753,
+      0.22930404809235327
+    ],
+    "goal_fk_error_m": 1.5792624725646182e-12,
+    "goal_witness": [
+      0.26349560968227365,
+      0.2179515920343363,
+      0.9673476053163228,
+      -1.3480348627729515,
+      -0.7119047009827708,
+      0.23938948683246938
+    ],
+    "proof": "collision-free joint-limit-valid FK endpoint; path connectivity not certified",
+    "valid": true
+  },
+  "family": "anchor",
+  "gates": [
+    {
+      "center": [
+        0.3782253114512393,
+        0.14810188219127937
+      ],
+      "id": 1,
+      "normal": [
+        0.1884682238744708,
+        0.9820792883416299
+      ],
+      "tangent": [
+        0.9820792883416299,
+        -0.1884682238744708
+      ],
+      "width_m": 0.08552031686265618
+    }
+  ],
+  "generation_attempts": 1,
+  "goal": [
+    0.39380860310987753,
+    0.22930404809235327
+  ],
+  "group": "anchor",
+  "id": "single300_anchor_test_w0_d0_r002",
+  "initial_q": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "observation_boxes": [
+    [
+      0.3616080152819186,
+      0.32954198537141,
+      0.3501134702262933,
+      0.015510075901520648,
+      1.3811941419511375
+    ],
+    [
+      0.4626549271314788,
+      0.3200214760306076,
+      0.3695019441587369,
+      0.015510075901520648,
+      1.3811941419511375
+    ]
+  ],
+  "obstacle_count": 2,
+  "obstacles": [
+    {
+      "center": [
+        0.4646570554272351,
+        0.8665148815430544
+      ],
+      "kind": "block",
+      "length": 1.443656328824592,
+      "width": 0.015510075901520648,
+      "yaw": 1.3811941419511375
+    },
+    {
+      "center": [
+        0.5638769116539533,
+        0.8474738628614499
+      ],
+      "kind": "block",
+      "length": 1.443656328824592,
+      "width": 0.015510075901520648,
+      "yaw": 1.3811941419511375
+    }
+  ],
+  "original_difficulty": "local",
+  "original_group": "long_parallel_walls",
+  "path_connectivity": "Not certified by endpoint FK",
+  "physical_hash": "56bf1e314ca05f8599855d3a3d813981187122aa947400b72cc47e9319e43397",
+  "seed": 202611450240000,
+  "selection_by_policy_success": false,
+  "shape_kind": "rotated_rectangle",
+  "source_file": "/home/biorobotics/codex-runs/ppo12_batch_scale2_20261206/data/anchor/test.json",
+  "source_file_sha256": "e633b43e1e24ef0651a38b429ac63ba5e8adbf68c2340e1d752c9802103c9e31",
+  "source_scene_id": "test_w0_d0_r002",
+  "split": "single_task_diagnostic_test",
+  "subtitle": "Long parallel walls; reaching only",
+  "target_witness": [
+    0.26349560968227365,
+    0.2179515920343363,
+    0.9673476053163228,
+    -1.3480348627729515,
+    -0.7119047009827708,
+    0.23938948683246938
+  ],
+  "title": "Anchoring-site reaching",
+  "training_started": false,
+  "training_use": false,
+  "type": "anchoring_site_reaching"
+}

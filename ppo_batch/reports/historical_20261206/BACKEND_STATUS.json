@@ -1,0 +1,44 @@
+{
+  "state": "gpu_training_operational_contact_parity_incomplete",
+  "migration_complete": false,
+  "backend": "mjlab + MuJoCo Warp",
+  "policies_per_group": 18,
+  "worlds_per_group": 72,
+  "each_policy_envs": 4,
+  "each_policy_rollout_batch": 1024,
+  "families": {
+    "wrap": {
+      "full_gpu_ppo_short_training": true,
+      "aggregate_transitions_s": 2362.87668796375,
+      "speedup_vs_one_cpu4_job": 2.5505107228374677,
+      "parity_accepted": true,
+      "selected_original_physics_smoke_replays_passed": true,
+      "not_a_benchmark_success_rate": true
+    },
+    "penetration": {
+      "full_gpu_ppo_short_training": true,
+      "aggregate_transitions_s": 2655.296687973746,
+      "speedup_vs_one_cpu4_job": 3.472792771970362,
+      "parity_accepted": true,
+      "selected_original_physics_smoke_replays_passed": true,
+      "not_a_benchmark_success_rate": true
+    },
+    "anchor": {
+      "full_gpu_ppo_short_training": true,
+      "aggregate_transitions_s": 2217.48544632393,
+      "speedup_vs_one_cpu4_job": 2.649407035407611,
+      "parity_accepted": false,
+      "selected_original_physics_smoke_replays_passed": true,
+      "not_a_benchmark_success_rate": true
+    }
+  },
+  "formal_training_started": false,
+  "cpu_formal_queue_stopped": true,
+  "remaining": "Anchor long-wall near-contact numerical parity exceeds thresholds. CCD tolerance sweep did not resolve it. No safety limits relaxed.",
+  "documented_differences": [
+    "GPU noslip=0 versus original 5",
+    "MULTICCD off, margins retained",
+    "Exact convex-hull geometry observation instead of observed legacy false-zero distances"
+  ],
+  "utc": "2026-12-06T20:26:20.339476+00:00"
+}

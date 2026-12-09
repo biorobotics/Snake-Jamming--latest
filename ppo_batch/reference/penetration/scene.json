@@ -1,0 +1,168 @@
+{
+  "anchor": [
+    0.020000000000000004,
+    0.0
+  ],
+  "difficulty": "I",
+  "difficulty_features": {
+    "absolute_yaw_rad": 0.03882174802976451,
+    "negative_gap_m": -0.2714149178741685,
+    "negative_initial_clearance_m": -0.071760394164418,
+    "passage_depth_m": 0.07116942542495207
+  },
+  "difficulty_score": 0.2675585284280937,
+  "endpoint_audit": {
+    "checks": {
+      "goal": {
+        "collision_free": true,
+        "contacts": [],
+        "in_map": true,
+        "joint_limits": true,
+        "tip": [
+          0.4767566962254206,
+          0.2414729931759608
+        ]
+      },
+      "start": {
+        "collision_free": true,
+        "contacts": [],
+        "in_map": true,
+        "joint_limits": true,
+        "tip": [
+          0.6336639999999999,
+          -6.501084393040202e-13
+        ]
+      }
+    },
+    "goal": [
+      0.4767566962254206,
+      0.2414729931759608
+    ],
+    "goal_fk_error_m": 0.0,
+    "goal_witness": [
+      0.7810518362444323,
+      0.7623248011080032,
+      0.7335407646972834,
+      -0.9903216957990301,
+      -0.23748750579574893,
+      0.9009837513029166
+    ],
+    "proof": "collision-free joint-limit-valid FK endpoint; path connectivity not certified",
+    "valid": true
+  },
+  "endpoint_method": "collision-free FK-bank witness; no policy-outcome selection",
+  "family": "penetration",
+  "gates": [
+    {
+      "center": [
+        0.4581492116399869,
+        0.1403331630081606
+      ],
+      "depth_m": 0.07116942542495207,
+      "id": 1,
+      "normal": [
+        0.038811997206559416,
+        0.9992465305783343
+      ],
+      "tangent": [
+        0.9992465305783343,
+        -0.038811997206559416
+      ],
+      "width_m": 0.2714149178741685
+    }
+  ],
+  "generation_attempts": 1,
+  "goal": [
+    0.4767566962254206,
+    0.2414729931759608
+  ],
+  "goal_adjustment_m": 0.0028992043907173125,
+  "group": "penetration",
+  "id": "single300_penetration_test_001",
+  "initial_q": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "layout_parameters": {
+    "center_LT_m": [
+      0.4581492116399869,
+      0.1403331630081606
+    ],
+    "gap_m": 0.2714149178741685,
+    "nominal_initial_surface_clearance_m": 0.071760394164418,
+    "passage_depth_m": 0.07116942542495207,
+    "wall_yaw_rad": -0.03882174802976451,
+    "walls_extend_to_workspace_edges": true
+  },
+  "nominal_goal": [
+    0.4740733681678951,
+    0.24037520602225074
+  ],
+  "observation_boxes": [
+    [
+      0.1546426382837197,
+      0.1521217416189446,
+      0.33605593955399105,
+      0.07116942542495207,
+      -0.03882174802976451
+    ],
+    [
+      0.8088860370133573,
+      0.12671010176145295,
+      0.4305876703567343,
+      0.07116942542495207,
+      -0.03882174802976451
+    ]
+  ],
+  "obstacle_count": 2,
+  "obstacles": [
+    {
+      "center": [
+        0.1546426382837197,
+        0.1521217416189446
+      ],
+      "kind": "block",
+      "length": 0.33605593955399105,
+      "width": 0.07116942542495207,
+      "yaw": -0.03882174802976451
+    },
+    {
+      "center": [
+        0.8088860370133573,
+        0.12671010176145295
+      ],
+      "kind": "block",
+      "length": 0.4305876703567343,
+      "width": 0.07116942542495207,
+      "yaw": -0.03882174802976451
+    }
+  ],
+  "original_difficulty": "local",
+  "original_group": "wide_gate",
+  "path_connectivity": "Not certified; initial and terminal FK validity alone do not prove a path.",
+  "physical_hash": "f51d7b70d6d39c4c8e2216e63ceccd42a9eb81ab7ef508cf6689eeae90318f11",
+  "seed": 20261139310000,
+  "selection_by_policy_success": false,
+  "shape_kind": "rotated_rectangle",
+  "source_file": "/home/biorobotics/codex-runs/ppo12_batch_scale2_20261206/data/penetration/test.json",
+  "source_file_sha256": "b72d5659410237875407d67c76d95cd3f6354a1f38e01925dfa848f5c60445c7",
+  "source_scene_id": "test_001",
+  "split": "single_task_diagnostic_test",
+  "subtitle": "Random width, location, direction and passage depth",
+  "target_witness": [
+    0.7810518362444323,
+    0.7623248011080032,
+    0.7335407646972834,
+    -0.9903216957990301,
+    -0.23748750579574893,
+    0.9009837513029166
+  ],
+  "title": "test_001",
+  "training_started": false,
+  "training_use": false,
+  "type": "single_full_width_gate"
+}

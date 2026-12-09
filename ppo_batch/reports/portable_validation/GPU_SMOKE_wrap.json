@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "family": "wrap",
+  "worlds": 8,
+  "steps": 48,
+  "aggregate_transitions": 384,
+  "wall_s": 1.4915353569995204,
+  "transitions_s": 257.45283086850986,
+  "ended_episodes": 0,
+  "includes": "policy inference, real GPU dynamics, convex geometry, reward, limits, RNE; no PPO update",
+  "warmup_excluded": true,
+  "physics_variant": "PPO1.2-batch_noslip0_MULTICCDoff_margin_retained",
+  "full_native_contact_parity": false,
+  "utc": "2026-12-09T01:41:55.779984+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "8cda003df0b8c0228ccfba98176f8c8f5f15a5a781538db1802955067edac4c2",
+  "cases": [
+    {
+      "family": "wrap",
+      "samples": 97,
+      "maximum_full_trace_difference": 0.0,
+      "success": true
+    },
+    {
+      "family": "penetration",
+      "samples": 126,
+      "maximum_full_trace_difference": 0.0,
+      "success": false
+    },
+    {
+      "family": "anchor",
+      "samples": 1501,
+      "maximum_full_trace_difference": 0.0,
+      "success": false
+    }
+  ],
+  "all_actual_q_dq_commands_torques_marker_velocity_reward_compared": true,
+  "utc": "2026-12-09T01:41:32.261881+00:00"
+}

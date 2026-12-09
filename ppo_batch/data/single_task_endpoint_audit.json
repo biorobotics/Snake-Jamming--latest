@@ -1,0 +1,7525 @@
+{
+  "passed": true,
+  "maps": 300,
+  "robot_parameter_fields": [
+    "body_mass",
+    "body_inertia",
+    "body_ipos",
+    "body_iquat",
+    "jnt_range",
+    "jnt_axis",
+    "jnt_pos",
+    "actuator_gainprm",
+    "actuator_biasprm",
+    "actuator_forcerange",
+    "dof_damping",
+    "dof_armature"
+  ],
+  "all_models_original_parameters": true,
+  "all_observations_finite_97D": true,
+  "continuous_path_certified": false,
+  "rows": [
+    {
+      "scene_id": "single300_penetration_test_106",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46048855908752173,
+            0.24272859775657682
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r003",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.3000134294849813e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5148308537373666,
+            0.23822230223209964
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r000",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.6653345369377348e-16,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.45270352985561396,
+            0.40290265392381275
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_174",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3681324868001022,
+            0.3988535043698258
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r006",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 4.676042196524062e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3207958006153467,
+            0.38072247075220117
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_251",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4218895769374645,
+            0.2289029408976862
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r006",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 5.960366542215797e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3601549472409071,
+            0.21489232197308314
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_443",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.2749709617320556e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973881489,
+            0.12383677733719647
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r007",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 5.662715577637e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.42780143236530943,
+            0.2610630348625788
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r000",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.8065308726818636e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.33659317931229277,
+            0.3237400374715531
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_298",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r008",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.4185061393652985e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4549061165035555,
+            0.40100126836151456
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_007",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_239",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4086941909335209,
+            0.2689788755844775
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_445",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_506",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r002",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.2017184743925975e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5206105619747067,
+            0.21421122979774126
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r009",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 2.198154025181746e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.34256539826925897,
+            0.35532346342337157
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r001",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 5.254484626736209e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.48162996705463823,
+            0.33519048333627444
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r002",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.2037951155381243e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4114443988476871,
+            0.2350811620396513
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d0_r005",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.725028353259341e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.41303407131171804,
+            0.29454213805597207
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d1_r008",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 4.301666526553699e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3515084037958545,
+            0.30014468153624935
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_479",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 7.564897101638211e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973861483,
+            0.12383677733684562
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_097",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_305",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 2.2794731819650494e-11,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973645091,
+            0.1238367773326674
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_195",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46519242477691913,
+            0.35127505782990875
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_183",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.38337470000274104,
+            0.15836527560731745
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_286",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5547532338426846,
+            0.2450070302922026
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_069",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_223",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40067261438922264,
+            0.2507000799508889
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_281",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4311122981081175,
+            0.33366404490356116
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_085",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.48480000913253807,
+            0.2681371465917053
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_104",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4341499214944893,
+            0.3492655260223817
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_098",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5272469420302603,
+            0.27385224617018833
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_483",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_084",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r002",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 2.1174552228989683e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4636574782010457,
+            0.31644778418601205
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_360",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r005",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 4.883798052093532e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.43683183394311426,
+            0.22177379252426505
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_355",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r004",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 3.897239747860912e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3526443104106898,
+            0.2934841522292042
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r000",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 6.251167552434223e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4440610022837752,
+            0.25739985872655086
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_037",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4086941909335209,
+            0.2689788755844775
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_247",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4003792232343999,
+            0.28676626300742775
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_295",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_537",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_000",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.428153038194378,
+            0.2630775739138721
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r007",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 7.429250471577604e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3261156021321586,
+            0.37978375426238997
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_392",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_498",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_399",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 9.915651991163505e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973771573,
+            0.12383677733509503
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r004",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.3743915342634358e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3958560768594439,
+            0.3202504998593323
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_046",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4941249799931913,
+            0.3326456618299875
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_352",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.1743903521918384e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973857443,
+            0.12383677733672999
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_045",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4974756318292711,
+            0.2936553208554024
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d0_r003",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 9.607395947130755e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.43023425453766956,
+            0.34372198646851854
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_140",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5041765160041327,
+            0.283484959472032
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_266",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40067261438922264,
+            0.2507000799508889
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_155",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 2.568756835249006e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973894282,
+            0.12383677733739243
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_463",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r008",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.6764093146729988e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46607346284998136,
+            0.2996314828543661
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d1_r005",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.828347631437847e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3299844519811726,
+            0.34190505540670285
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_104",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_082",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.44945181993351513,
+            0.33528248365132396
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r005",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 3.684167169611154e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.38670107387061436,
+            0.2593512319078275
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_294",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.42260618653129445,
+            0.38767999532924036
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_249",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4974756318292711,
+            0.2936553208554024
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_387",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_114",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 4.7488333762062205e-11,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759974334235,
+            0.12383677734646406
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d1_r008",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 8.635603887509096e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46441537453166676,
+            0.3159453337965884
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r007",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.6910519040210962e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3625287394449654,
+            0.35780512374627854
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_237",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4101522036716307,
+            0.34269790852684867
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_253",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 5.28927846396058e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973869485,
+            0.12383677733696716
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_079",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.47302776047421935,
+            0.2547303534600576
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d1_r009",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.505268664785752e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4684683955581507,
+            0.318687445561059
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_533",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r002",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 2.87705742439247e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3627495053510379,
+            0.36049763070816526
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_129",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5152538905480237,
+            0.2640967279586724
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_221",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.42865982988731305,
+            0.2773728501159275
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r008",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.8710708109213145e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4071908191095299,
+            0.3809565219721874
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_268",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r004",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 6.423569114434738e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5081041831536076,
+            0.23795824263217139
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r003",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.3992623119070684e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.2962505263657922,
+            0.3948290813585178
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r003",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 9.085322310289885e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4407020383913266,
+            0.385402916773593
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d1_r005",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 5.163318952384605e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.45189406982978647,
+            0.30783376239764126
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r000",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.848799667629598e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40621222476095326,
+            0.28812999745562484
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_280",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_432",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_377",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.5571561302006606e-16,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868963,
+            0.12383677733695657
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_242",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.49614640834151846,
+            0.30413917690060954
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_123",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4969422817730681,
+            0.23028818972449105
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_051",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4087118611474338,
+            0.2892394782974171
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_028",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_285",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 6.298824770238463e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.620375997387333,
+            0.1238367773365024
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_044",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.47725969897104215,
+            0.2790382979482034
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_105",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.3479497512346607e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868955,
+            0.12383677733697013
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_075",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.401553352223455,
+            0.34728454873695697
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_241",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.44723537566096966,
+            0.37541189122195673
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r005",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 2.6852712547870858e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.2983179330789954,
+            0.4100413395574314
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_100",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5109171329073321,
+            0.2046009446966649
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d0_r009",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 3.868048675272528e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.453955549780494,
+            0.2516800053949936
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_194",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_215",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r002",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 5.304314005234845e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.45705068414196837,
+            0.4030579506441906
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r003",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.180843061822034e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5414467600617993,
+            0.2705249311695471
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_578",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_471",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d1_r001",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.3966541454798847e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3474835802065668,
+            0.32600819815873416
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_180",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_367",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_290",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5250517891240488,
+            0.21574372064420558
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_111",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5358624093112571,
+            0.237244700514928
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_194",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4815105281856309,
+            0.32744703666787733
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r001",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 6.777409087821249e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.483952307192836,
+            0.22087855125681197
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_368",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_298",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5467314031385465,
+            0.2809168991346886
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_024",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46048855908752173,
+            0.24272859775657682
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_228",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_070",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_116",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.525212493339302,
+            0.22408911916101046
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_573",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_523",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r006",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 2.865974506684469e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.2965273236489856,
+            0.4069409044405774
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_550",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_054",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3946455418943368,
+            0.2960310674245896
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_001",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4767566962254206,
+            0.2414729931759608
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d1_r009",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.6597180742490925e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4713064454216548,
+            0.30018468627900685
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_184",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.38552140412217073,
+            0.27874954473103836
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_166",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_309",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_062",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4534478380712011,
+            0.35076457527501537
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r004",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.2762621535775075e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.44645716188504225,
+            0.22190623738030502
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_130",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_255",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.41056055489862087,
+            0.3239439062355688
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_176",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4380862516830275,
+            0.38880581941715375
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_095",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4153820754067786,
+            0.2870396349999069
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_497",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r000",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.2081170262248698e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4308873650409799,
+            0.3780871444203532
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_261",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r001",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 2.3617455295730845e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.34826042899669996,
+            0.2784768201465759
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_499",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r005",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 7.106611207751479e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.29559022089060055,
+            0.4037134000425535
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r003",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.1800708805568807e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3008635709399154,
+            0.3798685259133273
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_505",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.2994318027969134e-11,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973545229,
+            0.1238367773305877
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_418",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_375",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_126",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_439",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_516",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.49058548446159e-11,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.62037599742121,
+            0.12383677734336092
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_219",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4341492830505309,
+            0.2515013045869751
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r007",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 5.789617203028212e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4583838408036771,
+            0.4093494827069936
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d1_r006",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.4946834900704542e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.34780387892798703,
+            0.3176015517410728
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r005",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 6.9274090687211815e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.44412615325158006,
+            0.37262067497748746
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_268",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5073897721165267,
+            0.18370976053289156
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_135",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 4.648560873050239e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973822487,
+            0.12383677733688125
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_039",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4482264100945963,
+            0.2215103375939763
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d1_r007",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 3.403130514559221e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.39029281741451316,
+            0.3090198069342704
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r009",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 3.3835856773267964e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4023663895313236,
+            0.37824427105538233
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_179",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_256",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40067261438922264,
+            0.2507000799508889
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r007",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 2.328276040800147e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.2956307991231327,
+            0.3982442619683394
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_263",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.38552140412217073,
+            0.27874954473103836
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_464",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d0_r004",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 9.306877838413741e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.47996914890845216,
+            0.27173050298142765
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_250",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_195",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r004",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 5.900657821081418e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4417916219394073,
+            0.41055340459688205
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_283",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_006",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.428153038194378,
+            0.2630775739138721
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r009",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.3401662900543245e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.424948599555621,
+            0.2809870974932851
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_119",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4341492830505309,
+            0.2515013045869751
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_033",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_200",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5041765160041327,
+            0.283484959472032
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_436",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_277",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4087118611474338,
+            0.2892394782974171
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_157",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4261109169144333,
+            0.3184888831392131
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_555",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.9954093786340612e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973853877,
+            0.12383677733565099
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r006",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 7.953966726930055e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.37933046119716596,
+            0.1964619232312827
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_236",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.524185985233363,
+            0.24331187742203814
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_482",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.2916472173683601e-11,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.620375997374227,
+            0.12383677733444365
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_342",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r001",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.3325542976139267e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.44521954440640676,
+            0.4052799819031763
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_149",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5341312620721965,
+            0.19337769628682128
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_111",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r009",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 9.639140184324653e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5173292410026851,
+            0.26803269880335334
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r004",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.256546635305594e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.43945181723943844,
+            0.4181300107771447
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r006",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.3086927973270204e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.37381259253072585,
+            0.344725278862233
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_101",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_494",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_088",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4746338210078371,
+            0.29477301521518917
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_060",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5576049608381215,
+            0.20429781050262216
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_137",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 6.982113514137927e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973871072,
+            0.123836777336291
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_062",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.4104589686913516e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973883061,
+            0.12383677733701061
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d1_r003",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.7655002830390387e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.31743855795772274,
+            0.37018045029880087
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_209",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40067261438922264,
+            0.2507000799508889
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_226",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.43604901825787573,
+            0.30291751429055025
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_030",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40067261438922264,
+            0.2507000799508889
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d0_r003",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 9.88301180387778e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.43324153410152666,
+            0.19869494467733811
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_022",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.47725969897104215,
+            0.2790382979482034
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_267",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3696122250786881,
+            0.342688912872301
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_169",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5299383078267614,
+            0.23808607626879305
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_163",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.509867054778545,
+            0.3362245249115622
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_283",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5041765160041327,
+            0.283484959472032
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_547",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_142",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5190836066782414,
+            0.2563733491199385
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_127",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.36608698079265717,
+            0.3188644860699851
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_208",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40505444980552274,
+            0.20773788966125986
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_217",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_083",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.49837291937184347,
+            0.2994622680215756
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_114",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4205635621138265,
+            0.26208012152134774
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_068",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.39603625353944294,
+            0.3376376208196982
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_049",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.383351857577102,
+            0.40172948671794684
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_288",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46535359438425145,
+            0.31639433427821767
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_017",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_041",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_120",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.36837212429676824,
+            0.33727664767366444
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_175",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.38273638995437864,
+            0.2116701340428677
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_449",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_347",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 8.408106222531373e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973951387,
+            0.12383677733861936
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r008",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 2.80371390179162e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.39635418701585995,
+            0.35269333336735764
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_174",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.815530355256397e-11,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.620375997424342,
+            0.12383677734428272
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r007",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 5.94879487870948e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.34287288392423254,
+            0.3744225203760123
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r001",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.973437438427916e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.34741779034906956,
+            0.3714530301894736
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_005",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.47871570190844986,
+            0.28932628527613524
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r001",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.402521136113713e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3467324595862179,
+            0.3239350936238212
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_115",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3577423385632121,
+            0.3569705992046208
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d1_r000",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.3148336735527056e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.42242854142644,
+            0.2980215587401154
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r004",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.0451734135809426e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.44871815992039465,
+            0.41584731418564935
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r002",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 6.535544997657378e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.453238630848615,
+            0.40486973379114466
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_272",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4574615453583604,
+            0.2755443516711808
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r005",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.052929662950576e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4384033811307641,
+            0.3812798512154526
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_252",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_245",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.45178752158318897,
+            0.32128140075918116
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_232",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 4.61331990993887e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973914115,
+            0.12383677733790485
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r002",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.5792624725646182e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.39380860310951143,
+            0.22930404809081703
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_245",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d1_r002",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.2081267397295974e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.48862053985267834,
+            0.34603699987641967
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r004",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.43888929518622e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4882307408381903,
+            0.36381308800721157
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d1_r006",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 4.2276033262255756e-16,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.36404649042803244,
+            0.3074663622944014
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_204",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46535359438425145,
+            0.31639433427821767
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_047",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40067261438922264,
+            0.2507000799508889
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_175",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_197",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4965488586695836,
+            0.28841105879415496
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_321",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_069",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.39603625353944294,
+            0.3376376208196982
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_243",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.38961750225995917,
+            0.31779359288974174
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r003",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 6.365626077919563e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4541784857470781,
+            0.3525650066073775
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d0_r002",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.4306915617612185e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3509159126939315,
+            0.38824663019598077
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r001",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.0718828143149089e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5234007052732114,
+            0.25942538298555234
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_510",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 4.3523364485458375e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868539,
+            0.12383677733694849
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r008",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.3329188578948346e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.2937048102146277,
+            0.4144611658380907
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r006",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.5229261993104408e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4651300669813858,
+            0.38874325194442444
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_193",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3993012858301867,
+            0.341658471773636
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_050",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.5272469420302603,
+            0.27385224617018833
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r005",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.3188870110497028e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.43408923898753476,
+            0.33206282632550804
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_181",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4715058457540175,
+            0.2980090706880724
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_586",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_186",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4003549448802989,
+            0.3059513961348361
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_381",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 6.8829910297771516e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.620375997386891,
+            0.12383677733695278
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r000",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 2.318641181779214e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.28338758995478003,
+            0.4158130814589512
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_248",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.42865982988731305,
+            0.2773728501159275
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r009",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.4586353828230535e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.28625728523208066,
+            0.399373823826776
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_453",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_098",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r003",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.4229219576724947e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.2977747146552967,
+            0.4024295964001409
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r009",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 4.7123736372289703e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4382245068621012,
+            0.3029063685603135
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d2_r009",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.6483821144685272e-14,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.29166959866513686,
+            0.4251653486694227
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_053",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.502709888841797,
+            0.25133199245689725
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r000",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 5.665579383745799e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.36716910386350493,
+            0.2390974049347335
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_514",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_146",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r000",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 9.00807159996735e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3526305660151848,
+            0.3381455731156806
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_437",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_133",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4464261981538735,
+            0.2560749275185046
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_329",
+      "family": "wrap",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r008",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 1.7828040354346984e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46935500201785146,
+            0.37305911254320007
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r009",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 3.832045034701596e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4368708213773281,
+            0.3954300237971492
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_199",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4561683188548733,
+            0.3257485132177474
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_261",
+      "family": "penetration",
+      "difficulty": "III",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.47693353814140654,
+            0.3233895027110555
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d0_r007",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 4.323054093790846e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.43284696278553986,
+            0.291125409570807
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_205",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d2_r002",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 9.858346424429118e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3114747481755539,
+            0.37682939355366374
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_250",
+      "family": "penetration",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.40505444980552274,
+            0.20773788966125986
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_109",
+      "family": "wrap",
+      "difficulty": "I",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d0_r007",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 1.2672710744665682e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3359442927687962,
+            0.3033442451398672
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_259",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4341499214944893,
+            0.3492655260223817
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r000",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 4.554902639071941e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.2935321713510786,
+            0.41137522565044515
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w0_d2_r004",
+      "family": "anchor",
+      "difficulty": "III",
+      "goal_fk_error_m": 3.580361673049448e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.44572034687016665,
+            0.39711521818908385
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d0_r000",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 1.4820986013749748e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.46656169059368463,
+            0.23800575883967962
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_211",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_308",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d1_r005",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 6.0149066007245374e-12,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.36626350221680737,
+            0.3265896481967211
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_315",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r006",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 5.994218877650691e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3222746338102531,
+            0.4002496418554382
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w1_d1_r006",
+      "family": "anchor",
+      "difficulty": "I",
+      "goal_fk_error_m": 2.783766235959766e-13,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3446231277635962,
+            0.336798797819027
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_wrap_test_050",
+      "family": "wrap",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6203759973868966,
+            0.1238367773369567
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_064",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.4116729383827223,
+            0.3470555008554149
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w3_d2_r002",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 2.0014830212433605e-16,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3019068404994629,
+            0.4120386023516158
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_anchor_test_w2_d1_r003",
+      "family": "anchor",
+      "difficulty": "II",
+      "goal_fk_error_m": 4.80772719905756e-15,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.36021280706451414,
+            0.3466275073223768
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "scene_id": "single300_penetration_test_020",
+      "family": "penetration",
+      "difficulty": "II",
+      "goal_fk_error_m": 0.0,
+      "checks": {
+        "start": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.6336639999999999,
+            -6.501084393040202e-13
+          ]
+        },
+        "goal": {
+          "joint_bounds": true,
+          "geometric_failure": null,
+          "marker": [
+            0.3605936861741233,
+            0.30801141108098856
+          ]
+        }
+      },
+      "valid": true
+    }
+  ],
+  "wall_s": 14.43464128099913,
+  "utc": "2026-12-09T01:19:50.785467+00:00"
+}

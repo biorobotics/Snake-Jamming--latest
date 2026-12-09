@@ -1,0 +1,582 @@
+{
+  "family": "anchor",
+  "scene_id": "test_w0_d0_r000",
+  "reference": "Source factory, compiled with migration native MuJoCo; original cameras removed only",
+  "mujoco_version": "3.11.0",
+  "dimensions": {
+    "nq": 6,
+    "nv": 6,
+    "nu": 6,
+    "ngeom": 54
+  },
+  "fields": {
+    "body_parentid": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "body_mass": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "body_inertia": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "body_ipos": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "body_iquat": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "body_pos": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "body_quat": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "jnt_type": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "jnt_bodyid": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "jnt_pos": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "jnt_axis": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "jnt_range": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "jnt_limited": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "dof_damping": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "dof_frictionloss": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "dof_armature": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_type": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_bodyid": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_dataid": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_size": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_pos": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_quat": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_friction": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_solref": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_solimp": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_margin": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_contype": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "geom_conaffinity": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "mesh_vert": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "mesh_face": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_trnid": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_gear": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_gainprm": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_biasprm": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_ctrlrange": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_forcerange": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_forcelimited": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    },
+    "actuator_ctrllimited": {
+      "shape_equal": true,
+      "max_absolute_difference": 0.0,
+      "exact_equal": true,
+      "within_1e_6": true
+    }
+  },
+  "all_robot_fields_within_1e_6": true,
+  "source_options": {
+    "timestep": 0.002,
+    "gravity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solver": 2,
+    "integrator": 0,
+    "cone": 1,
+    "noslip_iterations": 5,
+    "iterations": 100,
+    "disableflags": 1024,
+    "enableflags": 0,
+    "ccd_tolerance": 1e-06
+  },
+  "gpu_options": {
+    "timestep": 0.002,
+    "gravity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solver": 2,
+    "integrator": 0,
+    "cone": 1,
+    "noslip_iterations": 0,
+    "iterations": 100,
+    "disableflags": 525312,
+    "enableflags": 0,
+    "ccd_tolerance": 1e-06
+  },
+  "mesh_sha256_cpu": "55f7620aa89aeba02394407c0ff83050c2654d4212e3e5508c582f3a3f2572b5",
+  "mesh_sha256_gpu": "55f7620aa89aeba02394407c0ff83050c2654d4212e3e5508c582f3a3f2572b5",
+  "active_policy_order": [
+    "head_anchor_hinge",
+    "joint_2",
+    "joint_4",
+    "joint_6",
+    "joint_8",
+    "joint_10"
+  ],
+  "joint_limits_rad": [
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ],
+    [
+      -1.57079632679,
+      1.57079632679
+    ]
+  ],
+  "total_mass_kg": 2.7589271681644862,
+  "body_mass_kg": [
+    0.0,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.1,
+    0.10680056103056686,
+    0.023110036316473664,
+    0.10680056103056686,
+    0.1
+  ],
+  "body_inertia_kg_m2": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      2.915710417162597e-06,
+      2.915710417162597e-06,
+      3.3464756626691692e-06
+    ],
+    [
+      4.5464978406317936e-05,
+      4.263986705796823e-05,
+      2.511074229498369e-05
+    ],
+    [
+      0.001,
+      0.001,
+      0.001
+    ]
+  ],
+  "controller_kp": [
+    32.0,
+    32.0,
+    32.0,
+    32.0,
+    32.0,
+    32.0
+  ],
+  "controller_kv": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "actuator_limits_nm": [
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -2.0,
+      2.0
+    ],
+    [
+      -2.0,
+      2.0
+    ]
+  ],
+  "physics_options_identical": false,
+  "utc": "2026-12-06T20:44:37.887172+00:00"
+}

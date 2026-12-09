@@ -1,0 +1,22 @@
+{
+  "family": "wrap",
+  "policies": 18,
+  "worlds": 72,
+  "per_policy_envs": 4,
+  "per_policy_rollout_steps": 256,
+  "per_policy_rollout_batch": 1024,
+  "aggregate_transitions_s": 2381.234424452325,
+  "original_cpu4_transitions_s": 926.4327598415376,
+  "speedup_vs_one_original_cpu_job": 2.5703262316194704,
+  "setup_compile_s": 1.4091476676985621,
+  "rollout_and_update_wall_s": [
+    7.619083680212498,
+    7.719305047765374,
+    7.806369268335402,
+    7.740523071028292
+  ],
+  "original_sb3_hyperparameters_preserved": true,
+  "independent_optimizer_and_rng": true,
+  "variant": "PPO1.2-batch, documented solver/convex-distance migration",
+  "utc": "2026-12-06T20:49:37.548749+00:00"
+}

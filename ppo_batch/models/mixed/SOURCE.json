@@ -1,0 +1,21 @@
+{
+  "xml_sha256": "fef24ba51072ac4309fdaf4ad12eb8195b76704d274152c5c9eb98d576c35f62",
+  "mesh_sha256": "55f7620aa89aeba02394407c0ff83050c2654d4212e3e5508c582f3a3f2572b5",
+  "robot_parameter_checks": [
+    "body_mass",
+    "body_inertia",
+    "body_ipos",
+    "body_iquat",
+    "jnt_range",
+    "jnt_axis",
+    "jnt_pos",
+    "actuator_gainprm",
+    "actuator_biasprm",
+    "actuator_forcerange",
+    "dof_damping",
+    "dof_armature"
+  ],
+  "exact_source_XML": true,
+  "padded_inactive_boxes": "far outside sandbox; validity mask zero",
+  "utc": "2026-12-07T19:37:28.164574+00:00"
+}

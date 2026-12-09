@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "verified_asset_data_files": 38,
+  "checkpoint_sha256": "8cda003df0b8c0228ccfba98176f8c8f5f15a5a781538db1802955067edac4c2",
+  "counts": {
+    "train8000": 8000,
+    "test2000": 2000,
+    "validation500": 500,
+    "test500": 500,
+    "validation100": 100,
+    "single_task300": 300
+  },
+  "train_test_disjoint": true,
+  "single_task_levels": {
+    "I": 34,
+    "II": 33,
+    "III": 33
+  },
+  "utc": "2026-12-09T01:43:55.046230+00:00"
+}

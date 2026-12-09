@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "train": 8000,
+    "validation": 500,
+    "test": 2000
+  },
+  "sha256": {
+    "train": "f41535ff45d3b3ab9dc58983725bbcf4a9390e3224f339ac81f8309d8a49eac8",
+    "validation": "8ccbd21e0aae06d7870dac1a4ce00832960cee01d4d486f38474a5b7ad9607bd",
+    "test": "8a7027fd94ce59fdc65498dce799ab38bd8dc3678015a129f6c48faa59f2ee19"
+  },
+  "all_initial_terminal_FK_audited": true,
+  "physical_hash_disjoint": true,
+  "root_split_disjoint_for_mixed": true,
+  "policy_outcome_selection": false,
+  "continuous_path_certified": false,
+  "utc": "2026-12-07T19:40:07.924781+00:00"
+}

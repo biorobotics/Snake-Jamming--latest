@@ -1,0 +1,68 @@
+{
+  "family": "penetration",
+  "mujoco_version": "3.3.7",
+  "parity": {
+    "passed": true,
+    "transitions": 512,
+    "obs_reward_tolerance": 1e-10,
+    "termination_and_scene_ids_equal": true
+  },
+  "runs": [
+    {
+      "backend": "subproc",
+      "steps": 8192,
+      "wall_s": 12.162953444756567,
+      "transitions_s": 673.5206245101234,
+      "warmup_1024_steps_s": 2.3729435075074434,
+      "includes": "policy inference, real dynamics, reward, clearance, contact termination, Newton-Euler and PPO update; excludes periodic validation/rendering"
+    },
+    {
+      "backend": "thread",
+      "steps": 8192,
+      "wall_s": 31.161573737859726,
+      "transitions_s": 262.8878781576791,
+      "warmup_1024_steps_s": 3.9101220406591892,
+      "includes": "policy inference, real dynamics, reward, clearance, contact termination, Newton-Euler and PPO update; excludes periodic validation/rendering"
+    },
+    {
+      "backend": "thread",
+      "steps": 8192,
+      "wall_s": 27.536202313378453,
+      "transitions_s": 297.4992668476989,
+      "warmup_1024_steps_s": 4.050309271551669,
+      "includes": "policy inference, real dynamics, reward, clearance, contact termination, Newton-Euler and PPO update; excludes periodic validation/rendering"
+    },
+    {
+      "backend": "subproc",
+      "steps": 8192,
+      "wall_s": 10.714101560413837,
+      "transitions_s": 764.5998083747472,
+      "warmup_1024_steps_s": 1.5101439245045185,
+      "includes": "policy inference, real dynamics, reward, clearance, contact termination, Newton-Euler and PPO update; excludes periodic validation/rendering"
+    },
+    {
+      "backend": "subproc",
+      "steps": 8192,
+      "wall_s": 8.948937104083598,
+      "transitions_s": 915.415976748994,
+      "warmup_1024_steps_s": 1.408191405236721,
+      "includes": "policy inference, real dynamics, reward, clearance, contact termination, Newton-Euler and PPO update; excludes periodic validation/rendering"
+    },
+    {
+      "backend": "thread",
+      "steps": 8192,
+      "wall_s": 21.802252512425184,
+      "transitions_s": 375.74099260300505,
+      "warmup_1024_steps_s": 3.0279062781482935,
+      "includes": "policy inference, real dynamics, reward, clearance, contact termination, Newton-Euler and PPO update; excludes periodic validation/rendering"
+    }
+  ],
+  "utc": "2026-12-06T19:16:16.590293+00:00",
+  "median_steps_s": {
+    "subproc": 764.5998083747472,
+    "thread": 297.4992668476989
+  },
+  "thread_speedup": 0.3890914745062138,
+  "selected_backend": "subproc",
+  "complete": true
+}

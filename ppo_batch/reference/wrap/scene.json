@@ -1,0 +1,125 @@
+{
+  "difficulty": "I",
+  "difficulty_features": {
+    "maximum_span_factor": 1.092118328541389,
+    "obstacle_area_factor": 0.9496668284090376
+  },
+  "difficulty_score": 0.21953255425709517,
+  "endpoint_audit": {
+    "checks": {
+      "goal": {
+        "collision_free": true,
+        "contacts": [],
+        "in_map": true,
+        "joint_limits": true,
+        "tip": [
+          0.6203759973868966,
+          0.1238367773369567
+        ]
+      },
+      "start": {
+        "collision_free": true,
+        "contacts": [],
+        "in_map": true,
+        "joint_limits": true,
+        "tip": [
+          0.6336639999999999,
+          -6.501084393040202e-13
+        ]
+      }
+    },
+    "goal": [
+      0.6203759973868966,
+      0.1238367773369567
+    ],
+    "goal_fk_error_m": 0.0,
+    "goal_witness": [
+      0.25,
+      0.01,
+      0.03,
+      0.05,
+      0.08,
+      0.1
+    ],
+    "proof": "collision-free joint-limit-valid FK endpoint; path connectivity not certified",
+    "valid": true
+  },
+  "factors": {
+    "length": 0.8695640422749734,
+    "width": 1.092118328541389
+  },
+  "family": "wrap",
+  "gates": [],
+  "generation_attempts": 4,
+  "goal": [
+    0.6203759973868966,
+    0.1238367773369567
+  ],
+  "group": "wrap",
+  "id": "single300_wrap_test_033",
+  "initial_q": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "observation_boxes": [
+    [
+      0.6266213586150552,
+      0.0656334919882815,
+      0.03999994594464878,
+      0.05679015308415222,
+      0.0
+    ]
+  ],
+  "obstacle_count": 1,
+  "obstacles": [
+    {
+      "center": [
+        0.6266213586150552,
+        0.0656334919882815
+      ],
+      "kind": "block",
+      "length": 0.03999994594464878,
+      "width": 0.05679015308415222,
+      "yaw": 0.0
+    }
+  ],
+  "original_difficulty": "local",
+  "original_group": "length_width_only",
+  "perturbation": {
+    "aspect_factor": 0.7962177902795071,
+    "length_factor": 0.8695640422749734,
+    "magnitude": 0.13043595772502659,
+    "size_factor": 0.9745085060732089,
+    "target_distance_m": 0.0,
+    "target_offset_LT_m": [
+      0.0,
+      0.0
+    ],
+    "width_factor": 1.092118328541389,
+    "yaw_delta_deg": 0.0
+  },
+  "physical_hash": "5839d42397d03d3bd65f62cd8e5843ffb413a985c79dcd4c3cc938807f752bc1",
+  "seed": 62574540003,
+  "selection_by_policy_success": false,
+  "shape_kind": "rotated_rectangle",
+  "source_family": "length_width_only",
+  "source_file": "/home/biorobotics/codex-runs/ppo12_batch_scale2_20261206/data/wrap/test.json",
+  "source_file_sha256": "49b112edcc4c28edcb2e2bb1a4aa2cbb1d8356ab3b8b8965f8525d14b0408ecb",
+  "source_scene_id": "test_033",
+  "split": "single_task_diagnostic_test",
+  "target_witness": [
+    0.25,
+    0.01,
+    0.03,
+    0.05,
+    0.08,
+    0.1
+  ],
+  "template_id": "classic_PPO10_wrap",
+  "training_use": false,
+  "type": "wrap"
+}

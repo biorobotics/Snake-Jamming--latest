@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "zip_and_pth_native_full_trace_maximum_difference": 0.0,
+  "samples": 107,
+  "checkpoint_source": "GPU trained smoke, 4096 transitions",
+  "success_is_not_required_for_serialization_check": true
+}

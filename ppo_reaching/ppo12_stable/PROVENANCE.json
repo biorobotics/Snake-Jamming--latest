@@ -1,0 +1,27 @@
+{
+  "version": "PPO1.2-stable",
+  "source_run": "ppo_double_ablation_seed2026_20261117/approach_no_magnitude/A1/seed_2026",
+  "training_seed": 2026,
+  "additional_training_transitions": 262144,
+  "checkpoint_file": "checkpoints/ppo12_stable.zip",
+  "checkpoint_sha256": "8cda003df0b8c0228ccfba98176f8c8f5f15a5a781538db1802955067edac4c2",
+  "initial_checkpoint_file": "checkpoints/initial_4nm_success.zip",
+  "initial_checkpoint_sha256": "dcd77dc93b1c9d93af8842cb1d248330c88c35485e2a6e3e8e895618121f9f9b",
+  "approach_source_sha256": "b7d8a11a1db613898102090af390b6b86674105754510d48002a56950bffc144",
+  "asset_sha256": {
+    "archived_base.xml": "40477b5577a1ddf19e475172863c98dca4b7daef43c57cb251cc5215b2364e2e",
+    "ReU_Mesh.STL": "55f7620aa89aeba02394407c0ff83050c2654d4212e3e5508c582f3a3f2572b5"
+  },
+  "reference": {
+    "execution_time_s": 2.0599999999999947,
+    "final_goal_error_m": 0.019365294270173434,
+    "maximum_actuator_torque_nm": 1.5894857997698293,
+    "maximum_estimated_torque_nm": 1.6620735736635976,
+    "terminal_tip_speed_m_s": 0.12444215590717321,
+    "status": "success",
+    "validated_success": true,
+    "collision_count": 0,
+    "joint_limit_violations": 0
+  },
+  "scope": "Registered single-obstacle stable checkpoint; task-specific 300/400/600/1200-map fine-tuned models are separate experiments."
+}
